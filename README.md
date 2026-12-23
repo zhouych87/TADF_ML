@@ -6,7 +6,7 @@ Companion code and data archive for the revised manuscript:
 > Jiakai Fu, Jianfang Wu*, Yecheng Zhou*
 > Project repository: <https://github.com/zhouych87/TADF_ML>
 
-This archive accompanies the revised manuscript (`v10`), revised Supporting Information (`SI_v9`) and the response-to-reviewers letter (`response.docx`). It contains the curated datasets, raw literature inputs, 3D geometries and OPT3D descriptors, the **unmodified** original modelling scripts, archived benchmark results, held-out SHAP matrices, manuscript figures, and portable scripts (`reproduction/`) that regenerate every new analysis introduced during revision.
+It contains the curated datasets, raw literature inputs, 3D geometries and OPT3D descriptors, the **unmodified** original modelling scripts, archived benchmark results, held-out SHAP matrices, manuscript figures, and portable scripts (`reproduction/`) that regenerate every new analysis introduced during revision.
 
 ---
 
@@ -87,21 +87,7 @@ The revision separates four distinct protocols. **Do not mix numbers across prot
 
 ---
 
-## 4. Software environments and exact-reproduction notes
-
-| Workflow | Python | numpy / pandas | scikit-learn | xgboost / rdkit | Recorded in |
-|---|---|---|---|---|---|
-| node18 XGBoost benchmarks & LOOCV, native TreeSHAP export | 3.11.8 (Linux) | 1.26.4 / 2.3.3 | 1.4.1.post1 | xgboost **2.1.2** | `run_manifest.json` in each result dir |
-| Local refined SVR Oracle & inner-R² SVR | 3.12.16 (Windows) | 2.5.5 / 3.1.2 | 1.9.1 | RDKit 2026.09.3 | `run_manifest.json` |
-| Scaffold inner-MSE, matched random8, scaffold outer-MSE Oracle | 3.12.16 | 2.5.5 / 3.1.2 | 1.9.1 | xgboost 3.2.0 / rdkit 2026.09.3 | scripts in `reproduction/` |
-
-Notes:
-- RDKit 217 descriptors and Morgan 1024-bit blocks are computed directly from canonical SMILES by `raw_model_data.py` (`rdkit_descriptors` iterates `Descriptors._descList` in fixed order). Use RDKit 2026.09.3 (`requirements.txt`) to match curated descriptor values exactly.
-- Inside `model_zoo.py` (unchanged), tree models and XGBoost use fixed `n_jobs = 2` and the run seed. ExtraTrees and SVR refits reproduce archived test predictions to machine precision (~10⁻¹¹). **XGBoost cross-platform caveat:** refitting XGBoost 2.1.2 on a different OS/CPU (Windows vs. Linux/OpenMP runtime) can alter floating-point reduction order during histogram construction and lead to diverging tree splits after hundreds of boosting rounds even with identical seed and `n_jobs = 2`. For this reason we archive the exact node18 TreeSHAP values and provide `--mode archived` for bit-exact verification anywhere, and `--mode refit` for full end-to-end retraining with explicit reporting of refit-prediction differences. To reproduce the archived node18 TreeSHAP via refitting, run `--mode refit --target gap` on Linux with `environment-xgb212.yml`.
-
----
-
-## 5. Directory layout
+## 4. Directory layout
 
 ```
 .
@@ -132,9 +118,9 @@ Notes:
 
 ---
 
-## 6. Mapping manuscript / SI results to archive files
+## 5. Mapping manuscript / SI results to archive files
 
-### 6.1 Main-text figures
+### 5.1 Main-text figures
 
 | Figure | Content | Source / how to reproduce |
 |---|---|---|
@@ -147,7 +133,7 @@ Notes:
 
 Legacy exploratory survey heatmaps/plots (SI Figures S1–S6, legacy outer-test R² surveys not used for selection or claims in §3.2–4) are computed from the historical workflows under `data/datafigs` and legacy result exports (legacy matrices included in the Zenodo archive).
 
-### 6.2 Main SI tables and SI sections
+### 5.2 Main SI tables and SI sections
 
 - **Table S1 (λem performance)** and **Table S2 (ΔEST performance)** on the ten common 80/20 splits and LOOCV: computed from `outer_metrics.csv` / `fixed_metrics.csv` of the result directories listed in Table R7 (SI Table S10) and the LOOCV directories `optedcode/results/wlem_extratrees_loo_inner_mse_hpo/` and `gap_xgboost_loo_inner_mse_hpo/`. Every row's exact values, selection protocol and search budget are also tabulated in `response_supporting_tables.xlsx` (sheet `TableR7_RevisedSummary`).
 - **Table S3** (best post-hoc Oracle configurations and training-side comparators): selected configurations in `wlem_svr_oracle_outer_r2_local_fine/selected_configurations.jsonl`, `gap_xgboost_oracle_outer_r2_confirm/selected_configurations.jsonl`, `wlem_extratrees_grid_coarse/selected_configurations.jsonl` and `gap_xgboost_fixed_inner_r2/`.
@@ -161,7 +147,7 @@ Legacy exploratory survey heatmaps/plots (SI Figures S1–S6, legacy outer-test 
   - **S7 Best single-split and mean-model results in Figure 4, and best-model SHAP summary** — `outer_metrics.csv` / `outer_predictions.csv` of the two best Oracle dirs; `benchmark_outputs/shap/` and SI note on TreeSHAP additivity and verified pairing.
   - **S8 Additional benchmark tables (Tables S4–S18)** — exact one-to-one mapping in §6.3.
 
-### 6.3 Section S8 Tables S4–S18 ↔ Response Tables R1–R15
+### 5.3 Section S8 Tables S4–S18 ↔ Response Tables R1–R15
 
 | SI Table | Response Table | Content | Primary source files in this archive |
 |---|---|---|---|
@@ -183,7 +169,7 @@ Legacy exploratory survey heatmaps/plots (SI Figures S1–S6, legacy outer-test 
 
 ---
 
-## 7. Portable scripts in `reproduction/`
+## 6. Portable scripts in `reproduction/`
 
 All scripts resolve the package root relative to their own location (`Path(__file__).resolve().parents[1]`), contain no `/home/` or drive-letter paths, and accept `--output-dir` and (where applicable) `--workers` options.
 
@@ -204,14 +190,14 @@ Re-running a script with default settings writes to `reproduced_outputs/<analysi
 
 ---
 
-## 8. Data curation summary
+## 7. Data curation summary
 
 - **Emission wavelength λem (`wlem`):** 212 raw rows in `newdataandcode/em.csv` → 0 unrecoverable SMILES failures → 192 unique canonical molecules. 20 duplicate groups (20 extra rows merged; 7 groups with differing literature values, max spread 45 nm, mean spread among discordant groups 19.43 nm) consolidated by **minimum λem**. Range 371–693 nm.
 - **Singlet–triplet gap ΔEST (`gap`):** 205 raw rows in `newdataandcode/Est.csv` → 15 strings with trailing `?` repaired by removing `?` only (no atom/bond change) → 0 parse failures → 184 unique canonical molecules. 21 duplicate groups (21 extra rows merged; 9 groups with differing values, max spread 0.147 eV) consolidated by **maximum ΔEST**. Range −0.39 to +0.82 eV; **all five negative values retained** (−0.39, −0.35, −0.11, −0.08, −0.03 eV). The minimum (−0.39 eV, 39 heavy atoms) belongs to canonical SMILES `O=c1c2ccccc2c(=O)c2c1ccc1nc3c4cccc5c6cccc7c8cccc(c3nc12)c8n(c67)c54` (record-level literature metadata such as solvent/host and measurement condition were not retained in the inherited CSVs; this limitation is explicitly stated in revised §2.2.1 and Response 2.3).
 
 ---
 
-## 9. Note on SHAP provenance and corrected ΔEST dependence pairing
+## 8. Note on SHAP provenance and corrected ΔEST dependence pairing
 
 In the archived native TreeSHAP output for ΔEST, all SHAP values, base values and held-out molecule indices were verified by the additivity identity `base_value + Σ_j SHAP_j = predicted` to within `1.1 × 10⁻⁶` eV for all 370 held-out predictions. During the final release audit we found that an early intermediate long-format CSV had logged `feature_value` at local test-array positions `0…36` (`X[row_i, j]`) rather than the held-out molecule rows (`X[molecule_i, j]`). That column affected only the early ΔEST dependence/quartile summaries, not importance magnitudes, rankings, selection counts or Jaccard stability.
 
@@ -224,15 +210,8 @@ The files in `benchmark_outputs/shap/` are all computed from **correctly paired*
 
 ---
 
-## 10. License and data citation
+## 9. License and data citation
 
 Source code is released under the **MIT License** (see `LICENSE`); copyright Jiakai Fu, Jianfang Wu, Yecheng Zhou (2026). The experimental photophysical measurements in `em.csv` and `Est.csv` were compiled from the published literature surveyed in this manuscript; please cite the original experimental studies as well as this manuscript when reusing the data. Force-field 3D conformers and OPT3D descriptors are computational representations generated with RDKit (ETKDGv3, MMFF94s with UFF fallback), not experimental geometries.
 
 ---
-
-## 11. 中文快速使用说明（给作者上传用）
-
-- **上传到 GitHub（仓库 `zhouych87/TADF_ML`）：** 解压 GitHub 压缩包，把解压出来的所有文件（`README.md`、`LICENSE`、`optedcode/`、`reproduction/` 等）放到仓库根目录（与仓库原有同名文件合并替换前先确认备份）。`.gitignore` 已忽略 `reproduced_outputs/`。如果上传时不想把 78 MB 的 `descriptors.npy` 放进 git，保持 GitHub 包原样即可（包内本就不含该大文件）。
-- **上传到 Zenodo（获得 DOI 存档）：** 登录 <https://zenodo.org/> → New upload → 上传 Zenodo 完整压缩包（或在仓库页面关联 GitHub 自动发布 Release 触发 Zenodo 归档）。建议 License 选 **MIT**，Upload type 选 **Software**，把论文标题填入 Title，并把本文的 GitHub 地址填入 Related identifiers。Zenodo 包是自包含的，解压后无需重算 3D 构象即可直接运行。
-- **拿到 Zenodo DOI 之后：** 将 DOI 回填到论文 Data availability、§2.9、回复信 R2.5 以及 GitHub README 顶部。
-- **验证压缩包完整性：** 解压任意一个包后，运行 `python reproduction/verify_summary_statistics.py` 和 `python reproduction/curate_datasets.py` 即可在十几秒内确认核心数据、哈希与所有统计表数值完全吻合；`MANIFEST_SHA256.json` 列出了包内每个文件的 SHA-256。
