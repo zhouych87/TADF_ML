@@ -4,7 +4,7 @@ Companion code and data archive for the revised manuscript:
 
 > **A Systematic Machine Learning Framework for Predicting Key Properties of Energy Materials: A Case Study on High-Efficiency TADF Emitters**
 > Jiakai Fu, Jianfang Wu*, Yecheng Zhou*
-> Submitted to *Physical Chemistry Chemical Physics* (PCCP). Project repository: <https://github.com/zhouych87/TADF_ML>
+> Project repository: <https://github.com/zhouych87/TADF_ML>
 
 This archive accompanies the revised manuscript (`v10`), revised Supporting Information (`SI_v9`) and the response-to-reviewers letter (`response.docx`). It contains the curated datasets, raw literature inputs, 3D geometries and OPT3D descriptors, the **unmodified** original modelling scripts, archived benchmark results, held-out SHAP matrices, manuscript figures, and portable scripts (`reproduction/`) that regenerate every new analysis introduced during revision.
 
