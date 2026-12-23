@@ -1,0 +1,31 @@
+{
+  "candidate": 30,
+  "best_params": {
+    "select__blocks": [
+      "RDKit"
+    ],
+    "select__sl": null,
+    "select__nsc": null,
+    "select__method": "mutual_info",
+    "select__k": 40,
+    "select__corr_threshold": 0.95,
+    "model__config": {
+      "algorithm": "XGBoost",
+      "params": {
+        "subsample": 0.8,
+        "reg_lambda": 5.0,
+        "reg_alpha": 0.01,
+        "n_estimators": 600,
+        "min_child_weight": 3.0,
+        "max_depth": 3,
+        "learning_rate": 0.15,
+        "colsample_bytree": 0.6
+      }
+    }
+  },
+  "loo_R2": 0.4744006188182205,
+  "loo_MAE": 0.07513960040057321,
+  "loo_RMSE": 0.10573367391298231,
+  "fixed_candidate_loo_R2": 0.4517614788704134,
+  "oracle_selection": true
+}

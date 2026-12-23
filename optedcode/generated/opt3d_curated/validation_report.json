@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "molecules": 203,
+  "structures": 203,
+  "descriptor_shape": [
+    203,
+    12,
+    4000
+  ],
+  "finite_descriptors": true,
+  "finite_3d_coordinates": true,
+  "source_hashes_match": true,
+  "old_descriptor_directory_unchanged": true,
+  "all_15_repaired_molecules_regenerated": true,
+  "regenerated_descriptors_recalculated_from_sdf_indices": [
+    5,
+    16,
+    55,
+    56,
+    57,
+    58,
+    59,
+    68,
+    69,
+    70,
+    71,
+    72,
+    163,
+    200,
+    201
+  ],
+  "record_maps_match": {
+    "emission": 192,
+    "gap": 184
+  },
+  "unique_target_rows": true,
+  "boundary": "Integrity checks do not establish that force-field geometries are experimental conformers."
+}

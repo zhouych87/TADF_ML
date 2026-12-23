@@ -1,0 +1,11 @@
+split,best_candidate,feature_selection_method,k,corr_threshold,selected_descriptor_count,n_estimators,max_features,min_samples_leaf,max_depth,min_samples_split
+1,54,extra_trees,60,1.0,60,500,0.3,1,8.0,5
+2,68,extra_trees,20,0.8,20,300,sqrt,1,,2
+3,14,extra_trees,40,0.95,40,300,sqrt,1,16.0,2
+4,0,f_regression,80,0.95,80,300,0.7,2,,2
+5,13,mutual_info,100,0.8,78,500,0.7,1,16.0,2
+6,55,mutual_info,120,0.9,101,500,sqrt,1,24.0,2
+7,37,f_regression,160,0.8,84,500,0.5,1,,5
+8,4,extra_trees,160,0.9,102,500,0.3,1,24.0,2
+9,9,mutual_info,200,0.8,75,500,0.3,1,24.0,5
+10,67,mutual_info,40,0.95,40,300,1.0,2,24.0,5

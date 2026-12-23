@@ -1,0 +1,318 @@
+{
+  "status": "passed",
+  "source_files_unchanged": true,
+  "targets": {
+    "emission": {
+      "source": "newdataandcode\\em.csv",
+      "source_sha256": "1509119d3c8a4f94b3c2d1cab5028f20b318139f36170df5da602026e308be9c",
+      "rule": "one row per canonical SMILES; keep min lambda_em (nm); earliest source row on ties",
+      "input_rows": 212,
+      "valid_smiles_and_finite_targets": 212,
+      "unique_canonical_molecules": 192,
+      "duplicate_groups": 20,
+      "duplicate_extra_rows": 20,
+      "same_target_duplicate_groups": 13,
+      "conflicting_target_groups": 7,
+      "duplicate_group_size_distribution": {
+        "2": 20
+      },
+      "curated_rows": 192,
+      "curated_file": "optedcode\\curated\\em_unique_min.csv",
+      "curated_sha256": "99f29a765ca3f25343216860d4513ce3959bd7811f4a11fd32899185b9af3271",
+      "existing_3d_ready_molecules": 192,
+      "existing_3d_pending_molecules": 0,
+      "existing_3d_pending_canonical_smiles": [],
+      "conflict_resolutions": [
+        {
+          "canonical_smiles": "O=C(c1ccc(N2c3ccccc3Oc3ccccc32)cc1)c1cccc(C(=O)c2ccc(N3c4ccccc4Oc4ccccc43)cc2)c1",
+          "source_rows": [
+            4,
+            32
+          ],
+          "targets": [
+            541.0,
+            586.0
+          ],
+          "selected_source_row": 4,
+          "selected_target": 541.0,
+          "removed_source_rows": [
+            32
+          ]
+        },
+        {
+          "canonical_smiles": "c1ccc(-c2nc(-c3ccccc3)nc(-c3ccc(N4c5ccccc5C(c5ccccc5)(c5ccccc5)c5ccccc54)cc3)n2)cc1",
+          "source_rows": [
+            12,
+            184
+          ],
+          "targets": [
+            472.0,
+            476.0
+          ],
+          "selected_source_row": 12,
+          "selected_target": 472.0,
+          "removed_source_rows": [
+            184
+          ]
+        },
+        {
+          "canonical_smiles": "N#Cc1cc(N2c3ccccc3Oc3ccccc32)c(N2c3ccccc3Oc3ccccc32)cc1C#N",
+          "source_rows": [
+            49,
+            89
+          ],
+          "targets": [
+            608.0,
+            612.0
+          ],
+          "selected_source_row": 49,
+          "selected_target": 608.0,
+          "removed_source_rows": [
+            89
+          ]
+        },
+        {
+          "canonical_smiles": "N#Cc1cc(N2c3ccccc3Sc3ccccc32)c(N2c3ccccc3Sc3ccccc32)cc1C#N",
+          "source_rows": [
+            50,
+            90
+          ],
+          "targets": [
+            628.0,
+            605.0
+          ],
+          "selected_source_row": 90,
+          "selected_target": 605.0,
+          "removed_source_rows": [
+            50
+          ]
+        },
+        {
+          "canonical_smiles": "CC1(C)c2ccccc2N(c2cc(C#N)c(C#N)cc2N2c3ccccc3C(C)(C)c3ccccc32)c2ccccc21",
+          "source_rows": [
+            51,
+            88
+          ],
+          "targets": [
+            594.0,
+            557.0
+          ],
+          "selected_source_row": 88,
+          "selected_target": 557.0,
+          "removed_source_rows": [
+            51
+          ]
+        },
+        {
+          "canonical_smiles": "c1ccc2c(c1)Oc1ccccc1N2c1ccc2c(ccc3nc4ccc5cc(N6c7ccccc7Oc7ccccc76)ccc5c4nc32)c1",
+          "source_rows": [
+            52,
+            86
+          ],
+          "targets": [
+            610.0,
+            595.0
+          ],
+          "selected_source_row": 86,
+          "selected_target": 595.0,
+          "removed_source_rows": [
+            52
+          ]
+        },
+        {
+          "canonical_smiles": "COc1ccc(N(c2ccc(OC)cc2)c2ccc3c(ccc4nc5ccc6cc(N(c7ccc(OC)cc7)c7ccc(OC)cc7)ccc6c5nc43)c2)cc1",
+          "source_rows": [
+            53,
+            87
+          ],
+          "targets": [
+            600.0,
+            592.0
+          ],
+          "selected_source_row": 87,
+          "selected_target": 592.0,
+          "removed_source_rows": [
+            53
+          ]
+        }
+      ]
+    },
+    "gap": {
+      "source": "optedcode\\curated\\Est_repaired.csv",
+      "source_sha256": "cddc4a8025c099adf5182ca99a39a89e34e0d817d1ae0945594218871f77445e",
+      "rule": "one row per canonical SMILES; keep max delta_EST (eV); earliest source row on ties",
+      "input_rows": 205,
+      "valid_smiles_and_finite_targets": 205,
+      "unique_canonical_molecules": 184,
+      "duplicate_groups": 21,
+      "duplicate_extra_rows": 21,
+      "same_target_duplicate_groups": 12,
+      "conflicting_target_groups": 9,
+      "duplicate_group_size_distribution": {
+        "2": 21
+      },
+      "curated_rows": 184,
+      "curated_file": "optedcode\\curated\\Est_unique_max.csv",
+      "curated_sha256": "fa288c13ae5742887230099218899a76186874b1275383156e287adbaa349847",
+      "existing_3d_ready_molecules": 182,
+      "existing_3d_pending_molecules": 2,
+      "existing_3d_pending_canonical_smiles": [
+        "CC(C)(C)c1ccc2c(c1)c1cc(C(C)(C)C)ccc1n2-c1c(C#N)c(-n2c3ccc(C(C)(C)C)cc3c3cc(C(C)(C)C)ccc32)c(-n2c3ccc(C(C)(C)C)cc3c3cc(C(C)(C)C)ccc32)c(-n2c3ccc(C(C)(C)C)cc3c3cc(C(C)(C)C)ccc32)c1C#N",
+        "N#Cc1ccc2c(c1)C1(c3cc(C#N)ccc3-2)c2ccccc2N(c2ccccc2)c2ccccc21"
+      ],
+      "conflict_resolutions": [
+        {
+          "canonical_smiles": "c1ccc(-c2nc(-c3ccccc3)nc(-c3ccc(N4c5ccccc5C(c5ccccc5)(c5ccccc5)c5ccccc54)cc3)n2)cc1",
+          "source_rows": [
+            14,
+            177
+          ],
+          "targets": [
+            0.28,
+            0.133
+          ],
+          "selected_source_row": 14,
+          "selected_target": 0.28,
+          "removed_source_rows": [
+            177
+          ]
+        },
+        {
+          "canonical_smiles": "O=S(=O)(c1ccc(N2c3ccccc3N(c3ccccc3)c3ccccc32)cc1)c1ccc(N2c3ccccc3N(c3ccccc3)c3ccccc32)cc1",
+          "source_rows": [
+            17,
+            28
+          ],
+          "targets": [
+            0.09,
+            0.0939
+          ],
+          "selected_source_row": 28,
+          "selected_target": 0.0939,
+          "removed_source_rows": [
+            17
+          ]
+        },
+        {
+          "canonical_smiles": "CC1(C)c2ccccc2N(c2ccc(S(=O)(=O)c3ccc(N4c5ccccc5C(C)(C)c5ccccc54)cc3)cc2)c2ccccc21",
+          "source_rows": [
+            20,
+            55
+          ],
+          "targets": [
+            0.09,
+            0.08
+          ],
+          "selected_source_row": 20,
+          "selected_target": 0.09,
+          "removed_source_rows": [
+            55
+          ]
+        },
+        {
+          "canonical_smiles": "N#Cc1cc(N2c3ccccc3Oc3ccccc32)c(N2c3ccccc3Oc3ccccc32)cc1C#N",
+          "source_rows": [
+            44,
+            90
+          ],
+          "targets": [
+            0.1633,
+            0.16
+          ],
+          "selected_source_row": 44,
+          "selected_target": 0.1633,
+          "removed_source_rows": [
+            90
+          ]
+        },
+        {
+          "canonical_smiles": "N#Cc1cc(N2c3ccccc3Sc3ccccc32)c(N2c3ccccc3Sc3ccccc32)cc1C#N",
+          "source_rows": [
+            45,
+            91
+          ],
+          "targets": [
+            0.0633,
+            0.06
+          ],
+          "selected_source_row": 45,
+          "selected_target": 0.0633,
+          "removed_source_rows": [
+            91
+          ]
+        },
+        {
+          "canonical_smiles": "CC1(C)c2ccccc2N(c2cc(C#N)c(C#N)cc2N2c3ccccc3C(C)(C)c3ccccc32)c2ccccc21",
+          "source_rows": [
+            46,
+            89
+          ],
+          "targets": [
+            0.2733,
+            0.27
+          ],
+          "selected_source_row": 46,
+          "selected_target": 0.2733,
+          "removed_source_rows": [
+            89
+          ]
+        },
+        {
+          "canonical_smiles": "c1ccc2c(c1)Oc1ccccc1N2c1ccc2c(ccc3nc4ccc5cc(N6c7ccccc7Oc7ccccc76)ccc5c4nc32)c1",
+          "source_rows": [
+            47,
+            87
+          ],
+          "targets": [
+            0.0235,
+            0.02
+          ],
+          "selected_source_row": 47,
+          "selected_target": 0.0235,
+          "removed_source_rows": [
+            87
+          ]
+        },
+        {
+          "canonical_smiles": "COc1ccc(N(c2ccc(OC)cc2)c2ccc3c(ccc4nc5ccc6cc(N(c7ccc(OC)cc7)c7ccc(OC)cc7)ccc6c5nc43)c2)cc1",
+          "source_rows": [
+            48,
+            88
+          ],
+          "targets": [
+            0.1935,
+            0.19
+          ],
+          "selected_source_row": 48,
+          "selected_target": 0.1935,
+          "removed_source_rows": [
+            88
+          ]
+        },
+        {
+          "canonical_smiles": "CC1(C)c2ccccc2N(c2ccc(-c3nc(-c4ccccc4)nc(-c4ccccc4)n3)cc2)c2ccccc21",
+          "source_rows": [
+            56,
+            178
+          ],
+          "targets": [
+            0.046,
+            0.062
+          ],
+          "selected_source_row": 178,
+          "selected_target": 0.062,
+          "removed_source_rows": [
+            56
+          ]
+        }
+      ]
+    }
+  },
+  "notes": [
+    "A duplicate group is one canonical SMILES with more than one valid finite-target row.",
+    "Duplicate extra rows count rows removed by collapsing each group to one representative.",
+    "Conflicting groups are not discarded wholesale; the declared extreme value is retained.",
+    "Existing 3D readiness refers to the previously generated OPT3D structure/descriptors; no new 3D calculation was run.",
+    "Previous model metrics and result directories were not overwritten."
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "partial_evaluation": false,
+  "code_and_source_hashes_match": true,
+  "splits": 10,
+  "candidate_rows": 800,
+  "outer_predictions": 390,
+  "best_candidate_and_training_fold_feature_selection_recalculated": true,
+  "all_best_models_refit_and_train_test_metrics_reproduced": true,
+  "boundary": "Post-hoc model-family focusing after earlier outer-test inspection; same 192 molecules and same ten outer partitions. Inner-only tuning does not remove this meta-selection bias. No independent external or scaffold-separated validation is claimed."
+}

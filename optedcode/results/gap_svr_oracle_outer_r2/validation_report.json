@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "stage": "svr_oracle_outer_r2",
+  "target": "gap",
+  "partial_evaluation": false,
+  "hostname": "node18",
+  "code_source_and_input_hashes_match": true,
+  "splits": 10,
+  "candidate_rows": 5000,
+  "deterministic_candidate_list_matches": true,
+  "maximum_outer_r2_and_all_best_models_reproduced": true,
+  "selection_used_outer_test_labels": true,
+  "boundary": "ORACLE EXPLORATION ONLY: outer-test labels select SVR hyperparameters by maximum R2. This is test-set leakage and optimistic post-hoc model selection. Not unbiased test performance; not external validation; not for confirmatory manuscript claims."
+}

@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "stage": "xgboost_inner_r2",
+  "target": "gap",
+  "partial_evaluation": false,
+  "hostname": "node18",
+  "code_source_and_input_hashes_match": true,
+  "splits": 10,
+  "candidate_count_total": 162,
+  "sampled_candidate_count": 150,
+  "oracle_champion_count": 12,
+  "inner_candidate_rows": 1620,
+  "deterministic_candidate_list_matches": true,
+  "chosen_indices_match_argmax_inner_R2": true,
+  "outer_predictions_and_metrics_reproduced": true,
+  "splits_chosen_from_sampled_pool": 10,
+  "splits_chosen_from_oracle_champions": 0
+}

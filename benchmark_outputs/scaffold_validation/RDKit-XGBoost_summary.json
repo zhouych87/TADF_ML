@@ -1,0 +1,23 @@
+{
+  "model": "RDKit-XGBoost",
+  "n_samples": 184,
+  "unique_scaffold_groups": 157,
+  "protocol": "10 GroupShuffleSplit 80/20 splits by Bemis-Murcko scaffold (acyclics unique by canonical SMILES), seed 20261206; inner 3-fold GroupKFold by scaffold on training only, mean inner MSE over 8 predeclared candidates; refit on outer-train",
+  "model_test_R2_mean": 0.29306583996496005,
+  "model_test_R2_sd": 0.1680744500707288,
+  "model_test_MAE_mean": 0.0928684797937646,
+  "model_test_MAE_sd": 0.01201223191124458,
+  "model_test_RMSE_mean": 0.13103725898134028,
+  "model_test_RMSE_sd": 0.02076456769349022,
+  "model_train_R2_mean": 0.9674648518758981,
+  "dummy_R2_mean": -0.0200324824570584,
+  "dummy_R2_sd": 0.016828144335002355,
+  "dummy_MAE_mean": 0.10770199365882213,
+  "dummy_RMSE_mean": 0.15917107455369534,
+  "ridge_R2_mean": 0.09082415302736743,
+  "ridge_R2_sd": 0.08261763204656464,
+  "ridge_MAE_mean": 0.1056057678556817,
+  "ridge_MAE_sd": 0.012031673722558697,
+  "ridge_RMSE_mean": 0.15019035849676962,
+  "mean_test_scaffolds": 32.0
+}

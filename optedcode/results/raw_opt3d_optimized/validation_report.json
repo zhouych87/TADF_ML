@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "partial_evaluation": false,
+  "code_hashes_match": true,
+  "descriptor_hash_match": true,
+  "source_hashes_match": true,
+  "targets": {
+    "emission": {
+      "records": 212,
+      "unique_molecules": 192,
+      "outer_folds": 15,
+      "predictions": 636,
+      "candidate_rows": 900,
+      "grouped_partitions_recalculated": true,
+      "metrics_recalculated": true,
+      "ensemble_predictions_recalculated": true,
+      "training_fold_feature_selection_recalculated": true
+    },
+    "gap": {
+      "records": 190,
+      "unique_molecules": 171,
+      "outer_folds": 15,
+      "predictions": 570,
+      "candidate_rows": 900,
+      "grouped_partitions_recalculated": true,
+      "metrics_recalculated": true,
+      "ensemble_predictions_recalculated": true,
+      "training_fold_feature_selection_recalculated": true
+    }
+  },
+  "boundary": "Numerical and grouping integrity only; no scaffold-separated or external validation claim."
+}

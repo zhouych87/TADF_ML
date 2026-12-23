@@ -1,0 +1,35 @@
+/home/share/software/miniconda3/lib/python3.11/site-packages/xgboost/core.py:265: FutureWarning: Your system has an old version of glibc (< 2.28). We will stop supporting Linux distros with glibc older than 2.28 after **May 31, 2025**. Please upgrade to a recent Linux distro (with glibc 2.28+) to use future versions of XGBoost.
+Note: You have installed the 'manylinux2014' variant of XGBoost. Certain features such as GPU algorithms or federated learning are not available. To use these features, please upgrade to a recent Linux distro with glibc 2.28+, and install the 'manylinux_2_28' variant.
+  warnings.warn(
+Validated delta_EST SVR oracle split 1/10
+Validated delta_EST SVR oracle split 2/10
+Validated delta_EST SVR oracle split 3/10
+Validated delta_EST SVR oracle split 4/10
+Validated delta_EST SVR oracle split 5/10
+Validated delta_EST SVR oracle split 6/10
+Validated delta_EST SVR oracle split 7/10
+Validated delta_EST SVR oracle split 8/10
+Validated delta_EST SVR oracle split 9/10
+Validated delta_EST SVR oracle split 10/10
+{
+  "status": "passed",
+  "stage": "svr_oracle_outer_r2",
+  "target": "gap",
+  "partial_evaluation": false,
+  "hostname": "node18",
+  "code_source_and_input_hashes_match": true,
+  "splits": 10,
+  "candidate_rows": 5000,
+  "deterministic_candidate_list_matches": true,
+  "maximum_outer_r2_and_all_best_models_reproduced": true,
+  "selection_used_outer_test_labels": true,
+  "boundary": "ORACLE EXPLORATION ONLY: outer-test labels select SVR hyperparameters by maximum R2. This is test-set leakage and optimistic post-hoc model selection. Not unbiased test performance; not external validation; not for confirmatory manuscript claims."
+}
+               mean       std
+test_R2    0.496257  0.185421
+test_MAE   0.070326  0.015684
+test_RMSE  0.097919  0.022933
+kernel counts: {'poly': 4, 'rbf': 6}
+method counts: {'mutual_info': 6, 'f_regression': 1, 'extra_trees': 3}
+同折对照（无泄漏 SVR inner-R²）：outer R² = 0.166702 ± 0.233716，平均 ΔR²(oracle − inner) = 0.329555。
+Completed splits=10, candidate rows=5000

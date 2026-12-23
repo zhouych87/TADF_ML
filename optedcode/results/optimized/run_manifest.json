@@ -1,0 +1,121 @@
+{
+  "seed": 20261204,
+  "outer": {
+    "folds": 5,
+    "repeats": 3
+  },
+  "inner": {
+    "folds": 3,
+    "shuffle": true,
+    "random_configurations": 40,
+    "selection_metric": "mean squared error"
+  },
+  "ensemble": {
+    "max_distinct_algorithms": 3,
+    "minimum_inner_mse_improvement": 0.005,
+    "weights": "nonnegative, sum to one, fitted to inner OOF predictions"
+  },
+  "targets": [
+    "emission",
+    "gap"
+  ],
+  "max_outer_splits_per_target": null,
+  "partial_evaluation": false,
+  "completed": true,
+  "python": "3.12.16 (main, Dec  1 2026, 16:01:46) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "scikit_learn": "1.9.1",
+  "xgboost": "3.2.0",
+  "boundary": "Conditional on supplied precomputed/pre-cleaned matrices; no structure-grouped or external validation.",
+  "matrix_hashes": {
+    "emission": {
+      "RDKit_rf_order": "d184dfed17051a563d274ee60bec7024788a48a94bf292ebd010fa358986f97e",
+      "Morgan_r2": "5206435c2d49fcd1fc05ceee108d4761d48877508774c7a36b9740e5992fa8bd",
+      "Morgan_r3": "d21af5040c539c92f3654ec2ff4a599924a7ea6d85c19237969c4024646e2e08",
+      "OPT3D_sl0.1_nsc300": "b84d5d7e05ab6945321f0fe4853c56253e5ca13cd165abd4df7d56dd50d08829",
+      "OPT3D_sl1.0_nsc40": "a7cbac2aea0420fdb92f6bb28e48bf9bd4687a0da6ebd7404c840814281916c0"
+    },
+    "gap": {
+      "RDKit_rf_order": "c7f0f01562482ace98defa8cb8cb0168a4f20fb42f1751647deb6215516a8955",
+      "Morgan_r1_rf_order": "e2530e2919d4a3453e452809dc266d96556b72ffac557f2adc8e4fbaece31faf",
+      "OPT3D_sl0.02_nsc380": "9053fa4755c49e67dbcebea944c53dedb63f9dc8afbe3ba3b5deec3882f15c59",
+      "OPT3D_sl0.1_nsc60": "d1f2bc5652e886fd18fa8723f0b2720c4e71d8ae94bdd26aacbb3610ed2b8bba"
+    }
+  },
+  "exact_duplicates_excluded": {
+    "emission": [
+      {
+        "kept": "RDKit_rf_order",
+        "duplicate": "RDKit_xgb_order",
+        "source": "data/datafigs/fig2f/em_rdkit_cleaned_processed_sorted.pkl"
+      }
+    ],
+    "gap": [
+      {
+        "kept": "RDKit_rf_order",
+        "duplicate": "RDKit_xgb_order",
+        "source": "data/fig3f/Est_rdkit_cleaned_sorted.pkl"
+      },
+      {
+        "kept": "Morgan_r1_rf_order",
+        "duplicate": "Morgan_r1_xgb_order",
+        "source": "data/fig3d/Est_1024m1_cleaned_sorted.pkl"
+      }
+    ]
+  },
+  "candidate_blocks": {
+    "emission": {
+      "RDKit_rf_order": {
+        "family": "RDKit",
+        "features": 219
+      },
+      "Morgan_r2": {
+        "family": "Morgan",
+        "features": 514,
+        "radius": 2
+      },
+      "Morgan_r3": {
+        "family": "Morgan",
+        "features": 514,
+        "radius": 3
+      },
+      "OPT3D_sl0.1_nsc300": {
+        "family": "OPT3D",
+        "features": 2400,
+        "sl": 0.1,
+        "nsc": 300
+      },
+      "OPT3D_sl1.0_nsc40": {
+        "family": "OPT3D",
+        "features": 320,
+        "sl": 1.0,
+        "nsc": 40
+      }
+    },
+    "gap": {
+      "RDKit_rf_order": {
+        "family": "RDKit",
+        "features": 226
+      },
+      "Morgan_r1_rf_order": {
+        "family": "Morgan",
+        "features": 1026,
+        "radius": 1
+      },
+      "OPT3D_sl0.02_nsc380": {
+        "family": "OPT3D",
+        "features": 3040,
+        "sl": 0.02,
+        "nsc": 380
+      },
+      "OPT3D_sl0.1_nsc60": {
+        "family": "OPT3D",
+        "features": 480,
+        "sl": 0.1,
+        "nsc": 60
+      }
+    }
+  }
+}

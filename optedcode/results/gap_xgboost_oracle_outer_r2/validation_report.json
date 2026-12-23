@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "stage": "xgboost_oracle_outer_r2",
+  "target": "gap",
+  "partial_evaluation": false,
+  "hostname": "node18",
+  "code_and_source_hashes_match": true,
+  "splits": 10,
+  "candidate_rows": 4860,
+  "outer_predictions": 370,
+  "maximum_outer_r2_and_all_best_models_reproduced": true,
+  "boundary": "ORACLE EXPLORATION ONLY: outer-test labels select XGBoost hyperparameters by maximum R2. This is test-set leakage and optimistic post-hoc model selection. Not unbiased test performance; not external validation; not for confirmatory manuscript claims."
+}

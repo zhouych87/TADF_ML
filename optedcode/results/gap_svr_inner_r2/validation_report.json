@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "stage": "svr_inner_r2",
+  "target": "gap",
+  "partial_evaluation": false,
+  "hostname": "node18",
+  "code_source_and_input_hashes_match": true,
+  "splits": 10,
+  "candidate_count_total": 150,
+  "inner_candidate_rows": 1500,
+  "deterministic_candidate_list_matches": true,
+  "chosen_indices_match_argmax_inner_R2": true,
+  "outer_predictions_and_metrics_reproduced": true,
+  "selection_used_inner_folds_only": true
+}

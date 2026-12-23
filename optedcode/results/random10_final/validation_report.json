@@ -1,0 +1,56 @@
+{
+  "status": "passed",
+  "partial_evaluation": false,
+  "protocol": "10 random molecule-grouped 80/20 train-test splits",
+  "code_hashes_match": true,
+  "source_hashes_match": true,
+  "descriptor_hash_match": true,
+  "record_map_hash_match": true,
+  "lineage_source_hashes_match": true,
+  "final_nonzero_components_refit": true,
+  "targets": {
+    "emission": {
+      "records": 192,
+      "unique_molecules": 192,
+      "random_splits": 10,
+      "predictions": 390,
+      "candidate_rows": 600,
+      "train_test_counts": [
+        [
+          153,
+          39
+        ]
+      ],
+      "curated_target_and_canonical_order_recalculated": true,
+      "random_partitions_and_group_isolation_recalculated": true,
+      "metrics_and_ensemble_predictions_recalculated": true,
+      "inner_oof_simplex_weights_recalculated": true,
+      "training_fold_feature_selection_recalculated": true
+    },
+    "gap": {
+      "records": 184,
+      "unique_molecules": 184,
+      "random_splits": 10,
+      "predictions": 370,
+      "candidate_rows": 800,
+      "train_test_counts": [
+        [
+          147,
+          37
+        ]
+      ],
+      "curated_target_and_canonical_order_recalculated": true,
+      "random_partitions_and_group_isolation_recalculated": true,
+      "metrics_and_ensemble_predictions_recalculated": true,
+      "inner_oof_simplex_weights_recalculated": true,
+      "training_fold_feature_selection_recalculated": true
+    }
+  },
+  "nonzero_components_refit": 49,
+  "all_nonzero_outer_predictions_reproduced": true,
+  "nonzero_component_convergence_warnings": 0,
+  "selected_huber_fits": 8,
+  "selected_huber_convergence_warnings": 0,
+  "nonzero_pls_rank_cap_checked": true,
+  "boundary": "Integrity, reproducibility and training-only selection checks; not independent external or scaffold-separated validation. Test molecules may recur across random splits."
+}

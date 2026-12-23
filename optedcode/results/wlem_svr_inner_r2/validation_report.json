@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "stage": "svr_inner_r2",
+  "partial_evaluation": false,
+  "code_and_source_hashes_match": true,
+  "splits": 10,
+  "candidate_rows": 60480,
+  "outer_predictions": 390,
+  "maximum_inner_r2_selected_candidate_cv_and_all_best_models_reproduced": true,
+  "boundary": "Outer test partitions do not select candidates. The SVR family and broad grid were developed post hoc on these repeated splits; this is not independent external validation."
+}

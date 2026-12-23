@@ -1,0 +1,20 @@
+# Exact environment of the node18 XGBoost benchmarks and archived TreeSHAP:
+#   Python 3.11.8, numpy 1.26.4, pandas 2.3.3, scikit-learn 1.4.1.post1, xgboost 2.1.2.
+# Use this environment when recomputing archived XGBoost outer-test predictions or
+# TreeSHAP values with exact numerical identity (reproduction/compute_heldout_shap.py --target gap).
+name: tadf-xgb212
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=1.26.4
+  - pandas=2.3.3
+  - scipy>=1.11
+  - scikit-learn=1.4.1.post1
+  - xgboost=2.1.2
+  - rdkit
+  - matplotlib
+  - openpyxl
+  - pip
+  - pip:
+      - shap==0.46.0

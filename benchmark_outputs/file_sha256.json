@@ -1,0 +1,10 @@
+{
+  "data/wlem_clean.csv": "99f29a765ca3f25343216860d4513ce3959bd7811f4a11fd32899185b9af3271",
+  "data/EST_clean.csv": "fa288c13ae5742887230099218899a76186874b1275383156e287adbaa349847",
+  "newdataandcode/em.csv": "1509119d3c8a4f94b3c2d1cab5028f20b318139f36170df5da602026e308be9c",
+  "newdataandcode/Est.csv": "f222bccc923d05110dc103f4f1383535bd06476388ca02baea8acc18beed743f",
+  "optedcode/results/wlem_extratrees_grid_coarse/selected_configurations.jsonl": "b91ee6994ca536ae4c2df79b87611743cba60c6cf8cbe5ae8b1aad74c6d7496c",
+  "optedcode/results/wlem_svr_oracle_outer_r2_local_fine/selected_configurations.jsonl": "8f9067b0e0d66a8641995626504eb7b6e3473816d7e8f2e0fa5db623320e8eac",
+  "optedcode/results/gap_xgboost_fixed_inner_r2/fixed_metrics.csv": "42ed3efef07e9d5921b0a2cb59a428e672ba5018d81b60e0d4b9f72d027d586c",
+  "optedcode/results/gap_xgboost_oracle_outer_r2_confirm/selected_configurations.jsonl": "a35d6f16408c30a0878c084db86ac4d310d45f04882027caa043b4d2455190e5"
+}

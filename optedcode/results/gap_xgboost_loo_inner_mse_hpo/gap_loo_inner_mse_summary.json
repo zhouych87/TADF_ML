@@ -1,0 +1,16 @@
+{
+  "r2": 0.41932869695956465,
+  "mae": 0.07562349214841894,
+  "rmse": 0.1111350583907955,
+  "target": "gap",
+  "model_family": "XGBoost",
+  "n_samples": 184,
+  "n_outer_LOO_folds": 184,
+  "inner_CV": "3-fold GroupKFold by canonical molecule",
+  "selection_metric": "minimum mean inner MSE",
+  "candidate_count_per_outer_fold": 8,
+  "total_candidate_fits_including_refit": 4600,
+  "mean_selected_inner_MSE": 0.012682379661203556,
+  "elapsed_seconds": 55.75388503074646,
+  "leakage_control": "For each outer LOO fold, feature selection, scaling and HPO use only the remaining molecules; the held-out molecule is never used to select or fit."
+}

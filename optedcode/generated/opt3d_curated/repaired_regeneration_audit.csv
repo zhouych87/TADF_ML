@@ -1,0 +1,16 @@
+canonical_smiles,repaired_source_rows,molecule_index,generation_origin,protocol,force_field,energy,converged,n_conformers_generated
+CC(C)(C)c1ccc(N2c3ccc(C(C)(C)C)cc3B3c4cc(C(C)(C)C)ccc4N(c4ccc(C(C)(C)C)cc4)c4cccc2c43)cc1,[2],5,regenerated_repaired,ETKDGv3-10conf-MMFF94s-UFF-fallback-v1,UFF,148.00535250040573,True,10
+CC1(C)c2ccccc2N(c2ccc(S(=O)(=O)c3ccc(N4c5ccccc5C(C)(C)c5ccccc54)cc3)cc2)c2ccccc21,[55],16,regenerated_repaired,ETKDGv3-10conf-MMFF94s-UFF-fallback-v1,MMFF94s,225.1397113685541,True,9
+c1ccc(N2c3ccccc3B3c4ccccc4N(c4ccccc4)c4cccc2c43)cc1,[58],55,regenerated_repaired,ETKDGv3-10conf-MMFF94s-UFF-fallback-v1,UFF,99.42779768073702,True,6
+c1ccc(-c2cccc(N3c4cc(-c5ccccc5)ccc4B4c5ccc(N(c6ccccc6)c6ccccc6)cc5N(c5ccccc5)c5cccc3c54)c2)cc1,[59],56,regenerated_repaired,ETKDGv3-10conf-MMFF94s-UFF-fallback-v1,UFF,170.71257608091557,True,9
+Cc1ccc2c(c1)B(c1c(C)cccc1C)c1cc(C)cc3c1N2c1ccc(C)cc1B3c1c(C)cccc1C,[60],57,regenerated_repaired,ETKDGv3-10conf-MMFF94s-UFF-fallback-v1,UFF,113.5901598528203,True,4
+Cc1ccc2c(c1)B(c1c(C(C)C)cc(C(C)C)cc1C(C)C)c1cc(C)cc3c1N2c1ccc(C)cc1B3c1c(C(C)C)cc(C(C)C)cc1C(C)C,[61],58,regenerated_repaired,ETKDGv3-10conf-MMFF94s-UFF-fallback-v1,UFF,136.21603065674134,True,9
+c1ccc(N(c2ccccc2)c2cc3c4c(c2)N(c2ccccc2)c2cc5c(cc2B4c2ccccc2N3c2ccccc2)B2c3ccccc3N(c3ccccc3)c3cc(N(c4ccccc4)c4ccccc4)cc(c32)N5c2ccccc2)cc1,[62],59,regenerated_repaired,ETKDGv3-10conf-MMFF94s-UFF-fallback-v1,UFF,257.45177761274584,True,10
+N#Cc1c(-n2c3ccccc3c3ccccc32)c(-n2c3ccccc3c3ccccc32)cc(-n2c3ccccc3c3ccccc32)c1-n1c2ccccc2c2ccccc21,[71],68,regenerated_repaired,ETKDGv3-10conf-MMFF94s-UFF-fallback-v1,MMFF94s,273.1443434157338,True,5
+CC(C)(C)c1ccc2c(c1)c1cc(C(C)(C)C)ccc1n2-c1cc(-n2c3ccc(C(C)(C)C)cc3c3cc(C(C)(C)C)ccc32)c(-n2c3ccc(C(C)(C)C)cc3c3cc(C(C)(C)C)ccc32)c(C#N)c1-n1c2ccc(C(C)(C)C)cc2c2cc(C(C)(C)C)ccc21,[72],69,regenerated_repaired,ETKDGv3-single-conf-MMFF94s-UFF-max500-curated-fallback-v1,MMFF94s,415.3337364749534,False,1
+N#Cc1c(-n2c3ccccc3c3ccccc32)c(-n2c3ccccc3c3ccccc32)c(-n2c3ccccc3c3ccccc32)c(-n2c3ccccc3c3ccccc32)c1-n1c2ccccc2c2ccccc21,[73],70,regenerated_repaired,ETKDGv3-10conf-MMFF94s-UFF-fallback-v1,MMFF94s,337.6688664057182,True,5
+CC(C)(C)c1ccc2c(c1)c1cc(C(C)(C)C)ccc1n2-c1c(C#N)c(-n2c3ccc(C(C)(C)C)cc3c3cc(C(C)(C)C)ccc32)c(-n2c3ccc(C(C)(C)C)cc3c3cc(C(C)(C)C)ccc32)c(-n2c3ccc(C(C)(C)C)cc3c3cc(C(C)(C)C)ccc32)c1-n1c2ccc(C(C)(C)C)cc2c2cc(C(C)(C)C)ccc21,[74],71,regenerated_repaired,ETKDGv3-single-conf-MMFF94s-UFF-max500-curated-fallback-v1,MMFF94s,512.7341804365128,False,1
+N#Cc1c(-n2c3ccccc3c3ccccc32)nc(-n2c3ccccc3c3ccccc32)c(C#N)c1-c1ccccc1,[75],72,regenerated_repaired,ETKDGv3-10conf-MMFF94s-UFF-fallback-v1,MMFF94s,184.51536877497387,True,6
+CC1(C)c2ccccc2N(c2ccc(-c3nc(-c4ccccc4)nc(-c4ccccc4)n3)cc2)c2ccccc21,[56],163,regenerated_repaired,ETKDGv3-10conf-MMFF94s-UFF-fallback-v1,MMFF94s,71.51849784143297,True,5
+CC(C)(C)c1ccc2c(c1)c1cc(C(C)(C)C)ccc1n2-c1c(C#N)c(-n2c3ccc(C(C)(C)C)cc3c3cc(C(C)(C)C)ccc32)c(-n2c3ccc(C(C)(C)C)cc3c3cc(C(C)(C)C)ccc32)c(-n2c3ccc(C(C)(C)C)cc3c3cc(C(C)(C)C)ccc32)c1C#N,[57],200,regenerated_repaired,ETKDGv3-single-conf-MMFF94s-UFF-max500-curated-fallback-v1,MMFF94s,409.21044320959663,False,1
+N#Cc1ccc2c(c1)C1(c3cc(C#N)ccc3-2)c2ccccc2N(c2ccccc2)c2ccccc21,[76],201,regenerated_repaired,ETKDGv3-10conf-MMFF94s-UFF-fallback-v1,MMFF94s,163.95511015903554,True,10

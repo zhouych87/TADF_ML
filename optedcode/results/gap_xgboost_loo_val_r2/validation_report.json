@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "stage": "xgboost_loo_val_r2",
+  "target": "gap",
+  "partial_evaluation": false,
+  "hostname": "node18",
+  "code_source_and_input_hashes_match": true,
+  "samples": 184,
+  "deterministic_candidate_list_matches": true,
+  "val_splits_are_disjoint_and_complete": true,
+  "chosen_candidate_is_argmax_val_R2": true,
+  "all_winner_and_fixed_predictions_reproduced": true,
+  "full_candidate_sweeps_spot_checked": [
+    0,
+    92,
+    183
+  ],
+  "loo_hpo_global": {
+    "R2": 0.35951392090926104,
+    "MAE": 0.08102521641674047,
+    "RMSE": 0.11671878219829727
+  },
+  "fixed_global": {
+    "R2": 0.44041515076918625,
+    "MAE": 0.0769410637083273,
+    "RMSE": 0.10909852372671575
+  }
+}

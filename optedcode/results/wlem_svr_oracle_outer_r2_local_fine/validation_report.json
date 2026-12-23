@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "stage": "svr_oracle_local_fine",
+  "partial_evaluation": false,
+  "code_and_source_hashes_match": true,
+  "splits": 10,
+  "candidate_rows": 3606,
+  "outer_predictions": 390,
+  "maximum_outer_r2_and_all_best_models_reproduced": true,
+  "boundary": "ORACLE EXPLORATION ONLY: outer-test labels guide all three stages and final selection. This is test-set leakage with additional post-hoc optimization. Not unbiased test performance."
+}

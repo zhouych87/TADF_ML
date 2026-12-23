@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "stage": "gap_rdkit_xgboost_outer_mse",
+  "target": "gap",
+  "partial_evaluation": false,
+  "hostname": "node18",
+  "code_source_and_input_hashes_match": true,
+  "splits": 10,
+  "candidate_rows": 1500,
+  "candidate_count_per_split": 150,
+  "deterministic_candidate_list_matches": true,
+  "selection": "outer_mse",
+  "minimum_selection_objective_and_best_models_reproduced": true,
+  "outer_predictions_and_metrics_reproduced": true,
+  "oracle_selection": true,
+  "boundary": "ORACLE EXPLORATION ONLY: outer-test labels select hyperparameters by minimum MSE. This is test-set leakage and optimistic post-hoc model selection; not unbiased test performance or external validation."
+}

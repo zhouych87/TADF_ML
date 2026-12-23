@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "rdkit": "2026.09.3",
+  "source": "newdataandcode\\Est.csv",
+  "source_sha256": "f222bccc923d05110dc103f4f1383535bd06476388ca02baea8acc18beed743f",
+  "repaired_file": "optedcode\\curated\\Est_repaired.csv",
+  "repaired_sha256": "cddc4a8025c099adf5182ca99a39a89e34e0d817d1ae0945594218871f77445e",
+  "rows": 205,
+  "unchanged_valid_rows": 190,
+  "repaired_rows": 15,
+  "unresolved_rows": 0,
+  "all_rows_valid_after": true,
+  "removed_single_question_mark_rows": [
+    55
+  ],
+  "removed_double_question_mark_rows": [
+    2,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76
+  ],
+  "cross_dataset_canonical_matches": 13,
+  "rdkit_only_repair_rows": [
+    57,
+    76
+  ],
+  "unique_canonical_molecules_after": 184,
+  "duplicate_groups_after": 21,
+  "duplicate_extra_rows_after": 21,
+  "conflicting_target_groups_after": 9,
+  "repaired_existing_gap_comparisons": [
+    {
+      "source_row": 55,
+      "existing_source_rows": [
+        20
+      ],
+      "repaired_target": "0.08",
+      "existing_targets": [
+        "0.09"
+      ],
+      "target_conflict": true
+    },
+    {
+      "source_row": 56,
+      "existing_source_rows": [
+        178
+      ],
+      "repaired_target": "0.046",
+      "existing_targets": [
+        "0.062"
+      ],
+      "target_conflict": true
+    }
+  ],
+  "target_values_unchanged": true,
+  "unchanged_valid_smiles_unchanged": true,
+  "repair_rule": "Only trailing question marks were removed; no atoms, bonds, charges or ring notation were edited.",
+  "boundary": "RDKit parsing validates chemical graph syntax, not compound identity, literature provenance or experimental assignment."
+}

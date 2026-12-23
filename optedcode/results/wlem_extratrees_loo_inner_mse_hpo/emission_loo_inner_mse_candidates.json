@@ -1,0 +1,162 @@
+[
+  {
+    "select__blocks": [
+      "RDKit"
+    ],
+    "select__sl": null,
+    "select__nsc": null,
+    "select__method": "f_regression",
+    "select__k": 20,
+    "select__corr_threshold": 1.0,
+    "model__config": {
+      "algorithm": "ExtraTrees",
+      "params": {
+        "n_estimators": 200,
+        "max_features": 0.3,
+        "max_depth": 10,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2
+      }
+    }
+  },
+  {
+    "select__blocks": [
+      "RDKit"
+    ],
+    "select__sl": null,
+    "select__nsc": null,
+    "select__method": "f_regression",
+    "select__k": 40,
+    "select__corr_threshold": 1.0,
+    "model__config": {
+      "algorithm": "ExtraTrees",
+      "params": {
+        "n_estimators": 200,
+        "max_features": 0.5,
+        "max_depth": 12,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2
+      }
+    }
+  },
+  {
+    "select__blocks": [
+      "RDKit"
+    ],
+    "select__sl": null,
+    "select__nsc": null,
+    "select__method": "f_regression",
+    "select__k": 80,
+    "select__corr_threshold": 1.0,
+    "model__config": {
+      "algorithm": "ExtraTrees",
+      "params": {
+        "n_estimators": 200,
+        "max_features": 0.7,
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2
+      }
+    }
+  },
+  {
+    "select__blocks": [
+      "RDKit"
+    ],
+    "select__sl": null,
+    "select__nsc": null,
+    "select__method": "extra_trees",
+    "select__k": 20,
+    "select__corr_threshold": 0.9,
+    "model__config": {
+      "algorithm": "ExtraTrees",
+      "params": {
+        "n_estimators": 200,
+        "max_features": 0.3,
+        "max_depth": 12,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2
+      }
+    }
+  },
+  {
+    "select__blocks": [
+      "RDKit"
+    ],
+    "select__sl": null,
+    "select__nsc": null,
+    "select__method": "extra_trees",
+    "select__k": 40,
+    "select__corr_threshold": 0.9,
+    "model__config": {
+      "algorithm": "ExtraTrees",
+      "params": {
+        "n_estimators": 200,
+        "max_features": 0.5,
+        "max_depth": 16,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2
+      }
+    }
+  },
+  {
+    "select__blocks": [
+      "RDKit"
+    ],
+    "select__sl": null,
+    "select__nsc": null,
+    "select__method": "extra_trees",
+    "select__k": 80,
+    "select__corr_threshold": 0.9,
+    "model__config": {
+      "algorithm": "ExtraTrees",
+      "params": {
+        "n_estimators": 200,
+        "max_features": 0.7,
+        "max_depth": null,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2
+      }
+    }
+  },
+  {
+    "select__blocks": [
+      "RDKit"
+    ],
+    "select__sl": null,
+    "select__nsc": null,
+    "select__method": "f_regression",
+    "select__k": 40,
+    "select__corr_threshold": 0.8,
+    "model__config": {
+      "algorithm": "ExtraTrees",
+      "params": {
+        "n_estimators": 200,
+        "max_features": 0.4,
+        "max_depth": 8,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2
+      }
+    }
+  },
+  {
+    "select__blocks": [
+      "RDKit"
+    ],
+    "select__sl": null,
+    "select__nsc": null,
+    "select__method": "extra_trees",
+    "select__k": 40,
+    "select__corr_threshold": 1.0,
+    "model__config": {
+      "algorithm": "ExtraTrees",
+      "params": {
+        "n_estimators": 200,
+        "max_features": 0.6,
+        "max_depth": 20,
+        "min_samples_leaf": 1,
+        "min_samples_split": 2
+      }
+    }
+  }
+]

@@ -1,0 +1,687 @@
+{
+  "status": "completed",
+  "targets": {
+    "emission": {
+      "source": "newdataandcode\\em.csv",
+      "source_sha256": "1509119d3c8a4f94b3c2d1cab5028f20b318139f36170df5da602026e308be9c",
+      "rows": 212,
+      "columns": [
+        "Chromophore",
+        "em"
+      ],
+      "valid_smiles": 212,
+      "invalid_smiles": 0,
+      "outer_whitespace_removed": 14,
+      "finite_targets": 212,
+      "valid_smiles_and_finite_targets": 212,
+      "unique_canonical_smiles": 192,
+      "canonical_duplicate_rows": 20,
+      "canonical_duplicate_groups": 20,
+      "canonical_groups_with_conflicting_targets": 7,
+      "existing_cleaned_rows": 177,
+      "existing_target_is_ordered_subsequence_of_raw_valid": true,
+      "greedy_subsequence_raw_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        62,
+        63,
+        64,
+        65,
+        66,
+        70,
+        71,
+        72,
+        73,
+        74,
+        78,
+        79,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        160,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202
+      ],
+      "target_min": 371.0,
+      "target_max": 693.0,
+      "invalid_rows": [],
+      "conflicting_groups": [
+        {
+          "canonical_smiles": "O=C(c1ccc(N2c3ccccc3Oc3ccccc32)cc1)c1cccc(C(=O)c2ccc(N3c4ccccc4Oc4ccccc43)cc2)c1",
+          "raw_indices": [
+            2,
+            30
+          ],
+          "source_rows": [
+            4,
+            32
+          ],
+          "targets": [
+            541.0,
+            586.0
+          ]
+        },
+        {
+          "canonical_smiles": "c1ccc(-c2nc(-c3ccccc3)nc(-c3ccc(N4c5ccccc5C(c5ccccc5)(c5ccccc5)c5ccccc54)cc3)n2)cc1",
+          "raw_indices": [
+            10,
+            182
+          ],
+          "source_rows": [
+            12,
+            184
+          ],
+          "targets": [
+            472.0,
+            476.0
+          ]
+        },
+        {
+          "canonical_smiles": "N#Cc1cc(N2c3ccccc3Oc3ccccc32)c(N2c3ccccc3Oc3ccccc32)cc1C#N",
+          "raw_indices": [
+            47,
+            87
+          ],
+          "source_rows": [
+            49,
+            89
+          ],
+          "targets": [
+            608.0,
+            612.0
+          ]
+        },
+        {
+          "canonical_smiles": "N#Cc1cc(N2c3ccccc3Sc3ccccc32)c(N2c3ccccc3Sc3ccccc32)cc1C#N",
+          "raw_indices": [
+            48,
+            88
+          ],
+          "source_rows": [
+            50,
+            90
+          ],
+          "targets": [
+            628.0,
+            605.0
+          ]
+        },
+        {
+          "canonical_smiles": "CC1(C)c2ccccc2N(c2cc(C#N)c(C#N)cc2N2c3ccccc3C(C)(C)c3ccccc32)c2ccccc21",
+          "raw_indices": [
+            49,
+            86
+          ],
+          "source_rows": [
+            51,
+            88
+          ],
+          "targets": [
+            594.0,
+            557.0
+          ]
+        },
+        {
+          "canonical_smiles": "c1ccc2c(c1)Oc1ccccc1N2c1ccc2c(ccc3nc4ccc5cc(N6c7ccccc7Oc7ccccc76)ccc5c4nc32)c1",
+          "raw_indices": [
+            50,
+            84
+          ],
+          "source_rows": [
+            52,
+            86
+          ],
+          "targets": [
+            610.0,
+            595.0
+          ]
+        },
+        {
+          "canonical_smiles": "COc1ccc(N(c2ccc(OC)cc2)c2ccc3c(ccc4nc5ccc6cc(N(c7ccc(OC)cc7)c7ccc(OC)cc7)ccc6c5nc43)c2)cc1",
+          "raw_indices": [
+            51,
+            85
+          ],
+          "source_rows": [
+            53,
+            87
+          ],
+          "targets": [
+            600.0,
+            592.0
+          ]
+        }
+      ],
+      "boundary": "Canonical SMILES identifies molecular graphs, not conformers, literature provenance or measurement equivalence."
+    },
+    "gap": {
+      "source": "newdataandcode\\Est.csv",
+      "source_sha256": "f222bccc923d05110dc103f4f1383535bd06476388ca02baea8acc18beed743f",
+      "rows": 205,
+      "columns": [
+        "SMILES",
+        "Est"
+      ],
+      "valid_smiles": 190,
+      "invalid_smiles": 15,
+      "outer_whitespace_removed": 0,
+      "finite_targets": 205,
+      "valid_smiles_and_finite_targets": 190,
+      "unique_canonical_smiles": 171,
+      "canonical_duplicate_rows": 19,
+      "canonical_duplicate_groups": 19,
+      "canonical_groups_with_conflicting_targets": 7,
+      "existing_cleaned_rows": 163,
+      "existing_target_is_ordered_subsequence_of_raw_valid": true,
+      "greedy_subsequence_raw_indices": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        61,
+        62,
+        63,
+        64,
+        65,
+        78,
+        79,
+        80,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        158,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195
+      ],
+      "target_min": -0.39,
+      "target_max": 0.82,
+      "invalid_rows": [
+        {
+          "source_row": 2,
+          "raw_index": 0,
+          "input_smiles": "B12C3=C(C=CC(=C3)C(C)(C)C)N(C4=C1C(=CC=C4)N(C5=C2C=C(C=C5)C(C)(C)C)C6=CC=C(C=C6)C(C)(C)C)C7=CC=C(C=C7)C(C)(C)C??"
+        },
+        {
+          "source_row": 55,
+          "raw_index": 53,
+          "input_smiles": "CC1(C2=CC=CC=C2N(C3=CC=CC=C31)C4=CC=C(C=C4)S(=O)(=O)C5=CC=C(C=C5)N6C7=CC=CC=C7C(C8=CC=CC=C86)(C)C)C?"
+        },
+        {
+          "source_row": 56,
+          "raw_index": 54,
+          "input_smiles": "CC1(C2=CC=CC=C2N(C3=CC=CC=C31)C4=CC=C(C=C4)C5=NC(=NC(=N5)C6=CC=CC=C6)C7=CC=CC=C7)C??"
+        },
+        {
+          "source_row": 57,
+          "raw_index": 55,
+          "input_smiles": "CC(C)(C)C1=CC2=C(C=C1)N(C3=C2C=C(C=C3)C(C)(C)C)C4=C(C(=C(C(=C4C#N)N5C6=C(C=C(C=C6)C(C)(C)C)C7=C5C=CC(=C7)C(C)(C)C)N8C9=C(C=C(C=C9)C(C)(C)C)C1=C8C=CC(=C1)C(C)(C)C)N1C2=C(C=C(C=C2)C(C)(C)C)C2=C1C=CC(=C2)C(C)(C)C)C#N??"
+        },
+        {
+          "source_row": 58,
+          "raw_index": 56,
+          "input_smiles": "B12C3=CC=CC=C3N(C4=C1C(=CC=C4)N(C5=CC=CC=C25)C6=CC=CC=C6)C7=CC=CC=C7??"
+        },
+        {
+          "source_row": 59,
+          "raw_index": 57,
+          "input_smiles": "B12C3=C(C=C(C=C3)C4=CC=CC=C4)N(C5=CC=CC(=C51)N(C6=C2C=CC(=C6)N(C7=CC=CC=C7)C8=CC=CC=C8)C9=CC=CC=C9)C1=CC=CC(=C1)C1=CC=CC=C1??"
+        },
+        {
+          "source_row": 60,
+          "raw_index": 58,
+          "input_smiles": "B1(C2=CC(=CC3=C2N(C4=C1C=C(C=C4)C)C5=C(B3C6=C(C=CC=C6C)C)C=C(C=C5)C)C)C7=C(C=CC=C7C)C??"
+        },
+        {
+          "source_row": 61,
+          "raw_index": 59,
+          "input_smiles": "B1(C2=CC(=CC3=C2N(C4=C1C=C(C=C4)C)C5=C(B3C6=C(C=C(C=C6C(C)C)C(C)C)C(C)C)C=C(C=C5)C)C)C7=C(C=C(C=C7C(C)C)C(C)C)C(C)C??"
+        },
+        {
+          "source_row": 62,
+          "raw_index": 60,
+          "input_smiles": "B12C3=CC=CC=C3N(C4=C1C(=CC(=C4)N(C5=CC=CC=C5)C6=CC=CC=C6)N(C7=CC8=C(B9C1=CC=CC=C1N(C1=C9C(=CC(=C1)N(C1=CC=CC=C1)C1=CC=CC=C1)N8C1=CC=CC=C1)C1=CC=CC=C1)C=C27)C1=CC=CC=C1)C1=CC=CC=C1??"
+        },
+        {
+          "source_row": 71,
+          "raw_index": 69,
+          "input_smiles": "C1=CC=C2C(=C1)C3=CC=CC=C3N2C4=CC(=C(C(=C4N5C6=CC=CC=C6C7=CC=CC=C75)C#N)N8C9=CC=CC=C9C1=CC=CC=C18)N1C2=CC=CC=C2C2=CC=CC=C21??"
+        },
+        {
+          "source_row": 72,
+          "raw_index": 70,
+          "input_smiles": "CC(C)(C)C1=CC2=C(C=C1)N(C3=C2C=C(C=C3)C(C)(C)C)C4=CC(=C(C(=C4N5C6=C(C=C(C=C6)C(C)(C)C)C7=C5C=CC(=C7)C(C)(C)C)C#N)N8C9=C(C=C(C=C9)C(C)(C)C)C1=C8C=CC(=C1)C(C)(C)C)N1C2=C(C=C(C=C2)C(C)(C)C)C2=C1C=CC(=C2)C(C)(C)C??"
+        },
+        {
+          "source_row": 73,
+          "raw_index": 71,
+          "input_smiles": "C1=CC=C2C(=C1)C3=CC=CC=C3N2C4=C(C(=C(C(=C4N5C6=CC=CC=C6C7=CC=CC=C75)N8C9=CC=CC=C9C1=CC=CC=C18)N1C2=CC=CC=C2C2=CC=CC=C21)N1C2=CC=CC=C2C2=CC=CC=C21)C#N??"
+        },
+        {
+          "source_row": 74,
+          "raw_index": 72,
+          "input_smiles": "CC(C)(C)C1=CC2=C(C=C1)N(C3=C2C=C(C=C3)C(C)(C)C)C4=C(C(=C(C(=C4N5C6=C(C=C(C=C6)C(C)(C)C)C7=C5C=CC(=C7)C(C)(C)C)N8C9=C(C=C(C=C9)C(C)(C)C)C1=C8C=CC(=C1)C(C)(C)C)N1C2=C(C=C(C=C2)C(C)(C)C)C2=C1C=CC(=C2)C(C)(C)C)N1C2=C(C=C(C=C2)C(C)(C)C)C2=C1C=CC(=C2)C(C)(C)C)C#N??"
+        },
+        {
+          "source_row": 75,
+          "raw_index": 73,
+          "input_smiles": "C1=CC=C(C=C1)C2=C(C(=NC(=C2C#N)N3C4=CC=CC=C4C5=CC=CC=C53)N6C7=CC=CC=C7C8=CC=CC=C86)C#N??"
+        },
+        {
+          "source_row": 76,
+          "raw_index": 74,
+          "input_smiles": "C1=CC=C(C=C1)N2C3=CC=CC=C3C4(C5=CC=CC=C52)C6=C(C=CC(=C6)C#N)C7=C4C=C(C=C7)C#N??"
+        }
+      ],
+      "conflicting_groups": [
+        {
+          "canonical_smiles": "c1ccc(-c2nc(-c3ccccc3)nc(-c3ccc(N4c5ccccc5C(c5ccccc5)(c5ccccc5)c5ccccc54)cc3)n2)cc1",
+          "raw_indices": [
+            12,
+            175
+          ],
+          "source_rows": [
+            14,
+            177
+          ],
+          "targets": [
+            0.28,
+            0.133
+          ]
+        },
+        {
+          "canonical_smiles": "O=S(=O)(c1ccc(N2c3ccccc3N(c3ccccc3)c3ccccc32)cc1)c1ccc(N2c3ccccc3N(c3ccccc3)c3ccccc32)cc1",
+          "raw_indices": [
+            15,
+            26
+          ],
+          "source_rows": [
+            17,
+            28
+          ],
+          "targets": [
+            0.09,
+            0.0939
+          ]
+        },
+        {
+          "canonical_smiles": "N#Cc1cc(N2c3ccccc3Oc3ccccc32)c(N2c3ccccc3Oc3ccccc32)cc1C#N",
+          "raw_indices": [
+            42,
+            88
+          ],
+          "source_rows": [
+            44,
+            90
+          ],
+          "targets": [
+            0.1633,
+            0.16
+          ]
+        },
+        {
+          "canonical_smiles": "N#Cc1cc(N2c3ccccc3Sc3ccccc32)c(N2c3ccccc3Sc3ccccc32)cc1C#N",
+          "raw_indices": [
+            43,
+            89
+          ],
+          "source_rows": [
+            45,
+            91
+          ],
+          "targets": [
+            0.0633,
+            0.06
+          ]
+        },
+        {
+          "canonical_smiles": "CC1(C)c2ccccc2N(c2cc(C#N)c(C#N)cc2N2c3ccccc3C(C)(C)c3ccccc32)c2ccccc21",
+          "raw_indices": [
+            44,
+            87
+          ],
+          "source_rows": [
+            46,
+            89
+          ],
+          "targets": [
+            0.2733,
+            0.27
+          ]
+        },
+        {
+          "canonical_smiles": "c1ccc2c(c1)Oc1ccccc1N2c1ccc2c(ccc3nc4ccc5cc(N6c7ccccc7Oc7ccccc76)ccc5c4nc32)c1",
+          "raw_indices": [
+            45,
+            85
+          ],
+          "source_rows": [
+            47,
+            87
+          ],
+          "targets": [
+            0.0235,
+            0.02
+          ]
+        },
+        {
+          "canonical_smiles": "COc1ccc(N(c2ccc(OC)cc2)c2ccc3c(ccc4nc5ccc6cc(N(c7ccc(OC)cc7)c7ccc(OC)cc7)ccc6c5nc43)c2)cc1",
+          "raw_indices": [
+            46,
+            86
+          ],
+          "source_rows": [
+            48,
+            88
+          ],
+          "targets": [
+            0.1935,
+            0.19
+          ]
+        }
+      ],
+      "boundary": "Canonical SMILES identifies molecular graphs, not conformers, literature provenance or measurement equivalence."
+    }
+  }
+}

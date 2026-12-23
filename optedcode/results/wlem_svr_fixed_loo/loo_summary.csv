@@ -1,0 +1,2 @@
+r2,mae,rmse,n_samples,candidate,mean_pooled_inner_R2,protocol,elapsed_seconds
+0.7423069967564708,21.52605321601077,31.044264063763638,192,2388,0.645767742424003,LOOCV with configuration frozen from prior pooled inner-R2 selection; hyperparameters not reselected in each LOO fold,23.682647705078125

@@ -1,0 +1,102 @@
+{
+  "t1": [
+    {
+      "model": "OPT3D-RF",
+      "k": 80,
+      "R2": 0.71,
+      "MAE": 25.7,
+      "RMSE": 31.5,
+      "implied_sd": 58.49403152577133
+    },
+    {
+      "model": "OPT3D-XGBoost",
+      "k": 20,
+      "R2": 0.71,
+      "MAE": 22.8,
+      "RMSE": 31.8,
+      "implied_sd": 59.051117540302485
+    },
+    {
+      "model": "Morgan FP-RF",
+      "k": 43,
+      "R2": 0.81,
+      "MAE": 20.5,
+      "RMSE": 28.4,
+      "implied_sd": 65.15406841923955
+    },
+    {
+      "model": "Morgan FP-XGBoost",
+      "k": 69,
+      "R2": 0.82,
+      "MAE": 19.1,
+      "RMSE": 26.0,
+      "implied_sd": 61.282587702834114
+    },
+    {
+      "model": "RDKit-RF",
+      "k": 20,
+      "R2": 0.78,
+      "MAE": 17.5,
+      "RMSE": 23.4,
+      "implied_sd": 49.88896762721284
+    },
+    {
+      "model": "RDKit-XGBoost",
+      "k": 50,
+      "R2": 0.83,
+      "MAE": 21.2,
+      "RMSE": 27.8,
+      "implied_sd": 67.42490376010056
+    }
+  ],
+  "t2": [
+    {
+      "model": "OPT3D-RF",
+      "k": 50,
+      "R2": 0.55,
+      "MAE": 0.08,
+      "RMSE": 0.12,
+      "implied_sd": 0.17888543819998318
+    },
+    {
+      "model": "OPT3D-XGBoost",
+      "k": 70,
+      "R2": 0.57,
+      "MAE": 0.07,
+      "RMSE": 0.11,
+      "implied_sd": 0.16774842736586515
+    },
+    {
+      "model": "Morgan FP-RF",
+      "k": 20,
+      "R2": 0.8,
+      "MAE": 0.06,
+      "RMSE": 0.08,
+      "implied_sd": 0.1788854381999832
+    },
+    {
+      "model": "Morgan FP-XGBoost",
+      "k": 50,
+      "R2": 0.75,
+      "MAE": 0.07,
+      "RMSE": 0.09,
+      "implied_sd": 0.18
+    },
+    {
+      "model": "RDKit-RF",
+      "k": 5,
+      "R2": 0.69,
+      "MAE": 0.07,
+      "RMSE": 0.1,
+      "implied_sd": 0.1796053020267749
+    },
+    {
+      "model": "RDKit-XGBoost",
+      "k": 50,
+      "R2": 0.61,
+      "MAE": 0.06,
+      "RMSE": 0.11,
+      "implied_sd": 0.17614096918559585
+    }
+  ]
+}

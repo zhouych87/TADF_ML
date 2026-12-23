@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "nonzero_components_refit": 39,
+  "all_nonzero_outer_predictions_reproduced": true,
+  "selected_huber_fits": 12,
+  "selected_huber_convergence_warnings": 0,
+  "all_convergence_warnings": 0,
+  "note": "Warnings from unselected search candidates do not affect final predictions; this audit covers every nonzero component and selected Huber inner fits."
+}

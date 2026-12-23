@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "stage": "svr_oracle_outer_r2",
+  "partial_evaluation": false,
+  "code_and_source_hashes_match": true,
+  "splits": 10,
+  "candidate_rows": 60480,
+  "outer_predictions": 390,
+  "maximum_outer_r2_and_all_best_models_reproduced": true,
+  "boundary": "ORACLE EXPLORATION ONLY: outer-test labels select SVR hyperparameters by maximum R2. This is test-set leakage and optimistic post-hoc model selection. Not unbiased test performance; not external validation; not for confirmatory manuscript claims."
+}

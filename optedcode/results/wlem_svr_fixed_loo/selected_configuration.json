@@ -1,0 +1,32 @@
+{
+  "candidate": 2388,
+  "params": {
+    "model__config": {
+      "algorithm": "SVR",
+      "params": {
+        "kernel": "rbf",
+        "C": 10.0,
+        "epsilon": 0.1,
+        "gamma": "scale"
+      }
+    },
+    "select__blocks": [
+      "RDKit"
+    ],
+    "select__corr_threshold": 0.95,
+    "select__k": 20,
+    "select__method": "extra_trees",
+    "select__nsc": null,
+    "select__sl": null
+  },
+  "summary": {
+    "r2": 0.7423069967564708,
+    "mae": 21.52605321601077,
+    "rmse": 31.044264063763638,
+    "n_samples": 192,
+    "candidate": 2388,
+    "mean_pooled_inner_R2": 0.645767742424003,
+    "protocol": "LOOCV with configuration frozen from prior pooled inner-R2 selection; hyperparameters not reselected in each LOO fold",
+    "elapsed_seconds": 23.682647705078125
+  }
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "r2": 0.7637870794618564,
+    "mae": 21.30899821207288,
+    "rmse": 29.722263500206857,
+    "target": "emission",
+    "model_family": "ExtraTrees",
+    "n_samples": 192,
+    "n_outer_LOO_folds": 192,
+    "inner_CV": "3-fold GroupKFold by canonical molecule",
+    "selection_metric": "minimum mean inner MSE",
+    "candidate_count_per_outer_fold": 8,
+    "total_candidate_fits_including_refit": 4800,
+    "mean_selected_inner_MSE": 1097.2526636799876,
+    "elapsed_seconds": 99.5425283908844,
+    "leakage_control": "For each outer LOO fold, feature selection, scaling and HPO use only the remaining molecules; the held-out molecule is never used to select or fit."
+  },
+  {
+    "r2": 0.41932869695956465,
+    "mae": 0.07562349214841894,
+    "rmse": 0.1111350583907955,
+    "target": "gap",
+    "model_family": "XGBoost",
+    "n_samples": 184,
+    "n_outer_LOO_folds": 184,
+    "inner_CV": "3-fold GroupKFold by canonical molecule",
+    "selection_metric": "minimum mean inner MSE",
+    "candidate_count_per_outer_fold": 8,
+    "total_candidate_fits_including_refit": 4600,
+    "mean_selected_inner_MSE": 0.012682379661203556,
+    "elapsed_seconds": 55.75388503074646,
+    "leakage_control": "For each outer LOO fold, feature selection, scaling and HPO use only the remaining molecules; the held-out molecule is never used to select or fit."
+  }
+]

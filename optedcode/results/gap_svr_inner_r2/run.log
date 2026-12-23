@@ -1,0 +1,45 @@
+/home/share/software/miniconda3/lib/python3.11/site-packages/xgboost/core.py:265: FutureWarning: Your system has an old version of glibc (< 2.28). We will stop supporting Linux distros with glibc older than 2.28 after **May 31, 2025**. Please upgrade to a recent Linux distro (with glibc 2.28+) to use future versions of XGBoost.
+Note: You have installed the 'manylinux2014' variant of XGBoost. Certain features such as GPU algorithms or federated learning are not available. To use these features, please upgrade to a recent Linux distro with glibc 2.28+, and install the 'manylinux_2_28' variant.
+  warnings.warn(
+Resuming from split 7/10
+GAP_SVR_INNER split=7/10 inner_R2=0.112100 test_R2=0.075236 chosen=43/150 time=1907.4s
+GAP_SVR_INNER split=8/10 inner_R2=0.114040 test_R2=0.258991 chosen=64/150 time=2060.8s
+GAP_SVR_INNER split=9/10 inner_R2=0.101270 test_R2=0.524821 chosen=46/150 time=1845.6s
+GAP_SVR_INNER split=10/10 inner_R2=0.278722 test_R2=-0.141806 chosen=64/150 time=1953.2s
+Completed: /home/share/zhouych/TADF2_xgb_outer_r2/optedcode/results/gap_svr_inner_r2
+/home/share/software/miniconda3/lib/python3.11/site-packages/xgboost/core.py:265: FutureWarning: Your system has an old version of glibc (< 2.28). We will stop supporting Linux distros with glibc older than 2.28 after **May 31, 2025**. Please upgrade to a recent Linux distro (with glibc 2.28+) to use future versions of XGBoost.
+Note: You have installed the 'manylinux2014' variant of XGBoost. Certain features such as GPU algorithms or federated learning are not available. To use these features, please upgrade to a recent Linux distro with glibc 2.28+, and install the 'manylinux_2_28' variant.
+  warnings.warn(
+Validated SVR inner R2 split 1/10; chosen index 47/150
+Validated SVR inner R2 split 2/10; chosen index 12/150
+Validated SVR inner R2 split 3/10; chosen index 27/150
+Validated SVR inner R2 split 4/10; chosen index 43/150
+Validated SVR inner R2 split 5/10; chosen index 28/150
+Validated SVR inner R2 split 6/10; chosen index 43/150
+Validated SVR inner R2 split 7/10; chosen index 44/150
+Validated SVR inner R2 split 8/10; chosen index 65/150
+Validated SVR inner R2 split 9/10; chosen index 47/150
+Validated SVR inner R2 split 10/10; chosen index 65/150
+{
+  "status": "passed",
+  "stage": "svr_inner_r2",
+  "target": "gap",
+  "partial_evaluation": false,
+  "hostname": "node18",
+  "code_source_and_input_hashes_match": true,
+  "splits": 10,
+  "candidate_count_total": 150,
+  "inner_candidate_rows": 1500,
+  "deterministic_candidate_list_matches": true,
+  "chosen_indices_match_argmax_inner_R2": true,
+  "outer_predictions_and_metrics_reproduced": true,
+  "selection_used_inner_folds_only": true
+}
+                   mean       std
+test_R2        0.166702  0.233716
+test_MAE       0.087313  0.017010
+test_RMSE      0.127586  0.029567
+inner_mean_R2  0.162758  0.101070
+kernel counts: {'rbf': 8, 'poly': 2}
+method counts: {'extra_trees': 7, 'f_regression': 2, 'mutual_info': 1}
+同协议 XGBoost inner-R2 对照：R² = 0.342045 ± 0.264895，平均 ΔR²(SVR−XGB) = -0.175344。

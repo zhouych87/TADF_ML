@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "stage": "xgboost_loo_cv_r2",
+  "target": "gap",
+  "partial_evaluation": false,
+  "hostname": "node18",
+  "code_source_and_input_hashes_match": true,
+  "candidate_rows": 151,
+  "loo_samples": 184,
+  "deterministic_candidate_list_matches": true,
+  "full_loo_sweeps_spot_checked": [
+    0,
+    75,
+    149
+  ],
+  "chosen_candidate_is_argmax_loo_R2": true,
+  "winner_predictions_and_metrics_reproduced": true,
+  "selection_used_loo_cv_labels": true,
+  "boundary": "SELECTION-BIASED EXPLORATION: the LOO-CV R2 used to rank candidates is the same estimate reported as performance. The argmax LOO R2 is optimistically biased (winner\u2019s curse across 150 candidates). Not an unbiased test metric; compare against the nested/val-based estimates for calibration."
+}

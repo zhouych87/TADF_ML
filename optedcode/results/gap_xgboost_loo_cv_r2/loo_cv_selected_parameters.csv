@@ -1,0 +1,2 @@
+candidate,selection_method,k,corr_threshold,n_estimators,learning_rate,max_depth,min_child_weight,subsample,colsample_bytree,reg_lambda,reg_alpha,loo_R2,loo_MAE,loo_RMSE
+30,mutual_info,40,0.95,600,0.15,3,3.0,0.8,0.6,5.0,0.01,0.4744006188182205,0.07513960040057321,0.10573367391298231

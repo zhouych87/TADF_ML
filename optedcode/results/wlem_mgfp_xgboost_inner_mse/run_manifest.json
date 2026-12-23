@@ -1,0 +1,206 @@
+{
+  "stage": "wlem_mgfp_xgboost_inner_mse",
+  "seed": 20261206,
+  "target": "emission",
+  "records": 192,
+  "unique_molecules": 192,
+  "model_family": "XGBoost",
+  "representation_key": "mgfp",
+  "representation": "MGFP (Morgan/ECFP radius 1-3, 1024-bit)",
+  "source_file": "data/wlem_clean.csv",
+  "source_sha256": "99f29a765ca3f25343216860d4513ce3959bd7811f4a11fd32899185b9af3271",
+  "outer": {
+    "n_splits": 10,
+    "test_size": 0.2,
+    "splitter": "same fixed GroupShuffleSplit partitions as wlem XGBoost oracle"
+  },
+  "selection": "inner_mse",
+  "selection_metric": "minimum mean inner-CV MSE over 5 deterministic GroupKFold folds",
+  "candidate_count_per_split": 150,
+  "search": "deterministic 150-candidate stratified random search shared by all splits",
+  "parallel_candidate_workers": 12,
+  "select_values": {
+    "select__method": [
+      "f_regression",
+      "mutual_info",
+      "extra_trees"
+    ],
+    "select__k": [
+      20,
+      40,
+      80,
+      160,
+      320
+    ],
+    "select__corr_threshold": [
+      0.8,
+      0.9,
+      0.95,
+      1.0
+    ]
+  },
+  "tree_values": {
+    "n_estimators": [
+      300,
+      600,
+      1000,
+      1500,
+      2000
+    ],
+    "learning_rate": [
+      0.03,
+      0.05,
+      0.1,
+      0.15
+    ],
+    "max_depth": [
+      2,
+      3,
+      4,
+      6,
+      8
+    ],
+    "min_child_weight": [
+      0.5,
+      1.0,
+      3.0,
+      6.0
+    ],
+    "subsample": [
+      0.6,
+      0.8,
+      1.0
+    ],
+    "colsample_bytree": [
+      0.5,
+      0.7,
+      1.0
+    ],
+    "reg_lambda": [
+      1.0,
+      5.0,
+      10.0
+    ],
+    "reg_alpha": [
+      0.0,
+      0.01,
+      0.1
+    ]
+  },
+  "smoke_test": false,
+  "max_splits": null,
+  "partial_evaluation": false,
+  "completed": true,
+  "python": "3.11.8 | packaged by conda-forge | (main, Feb 16 2024, 20:53:32) [GCC 12.3.0]",
+  "platform": "Linux-7.0.0-28-generic-x86_64-with-glibc2.39",
+  "hostname": "node18",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3",
+  "scikit_learn": "1.4.1.post1",
+  "xgboost": "2.1.2",
+  "generation_manifest": {
+    "completed": true,
+    "dataset": "one row per canonical molecule; emission minimum and repaired-gap maximum targets",
+    "rdkit": "2026.09.3",
+    "protocol": "ETKDGv3-10conf-MMFF94s-UFF-fallback-v1",
+    "sl_values": [
+      0.02,
+      0.03,
+      0.05,
+      0.08,
+      0.1,
+      0.15,
+      0.2,
+      0.3,
+      0.5,
+      0.7,
+      0.85,
+      1.0
+    ],
+    "max_nsc": 500,
+    "channels": 8,
+    "unique_input_molecules": 203,
+    "successful_molecules": 203,
+    "failed_molecules": 0,
+    "target_records": {
+      "emission": 192,
+      "gap": 184
+    },
+    "repaired_source_rows": [
+      2,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76
+    ],
+    "regenerated_repaired_molecules": 15,
+    "regenerated_repaired_canonical_smiles": [
+      "CC(C)(C)c1ccc(N2c3ccc(C(C)(C)C)cc3B3c4cc(C(C)(C)C)ccc4N(c4ccc(C(C)(C)C)cc4)c4cccc2c43)cc1",
+      "CC1(C)c2ccccc2N(c2ccc(S(=O)(=O)c3ccc(N4c5ccccc5C(C)(C)c5ccccc54)cc3)cc2)c2ccccc21",
+      "CC1(C)c2ccccc2N(c2ccc(-c3nc(-c4ccccc4)nc(-c4ccccc4)n3)cc2)c2ccccc21",
+      "CC(C)(C)c1ccc2c(c1)c1cc(C(C)(C)C)ccc1n2-c1c(C#N)c(-n2c3ccc(C(C)(C)C)cc3c3cc(C(C)(C)C)ccc32)c(-n2c3ccc(C(C)(C)C)cc3c3cc(C(C)(C)C)ccc32)c(-n2c3ccc(C(C)(C)C)cc3c3cc(C(C)(C)C)ccc32)c1C#N",
+      "c1ccc(N2c3ccccc3B3c4ccccc4N(c4ccccc4)c4cccc2c43)cc1",
+      "c1ccc(-c2cccc(N3c4cc(-c5ccccc5)ccc4B4c5ccc(N(c6ccccc6)c6ccccc6)cc5N(c5ccccc5)c5cccc3c54)c2)cc1",
+      "Cc1ccc2c(c1)B(c1c(C)cccc1C)c1cc(C)cc3c1N2c1ccc(C)cc1B3c1c(C)cccc1C",
+      "Cc1ccc2c(c1)B(c1c(C(C)C)cc(C(C)C)cc1C(C)C)c1cc(C)cc3c1N2c1ccc(C)cc1B3c1c(C(C)C)cc(C(C)C)cc1C(C)C",
+      "c1ccc(N(c2ccccc2)c2cc3c4c(c2)N(c2ccccc2)c2cc5c(cc2B4c2ccccc2N3c2ccccc2)B2c3ccccc3N(c3ccccc3)c3cc(N(c4ccccc4)c4ccccc4)cc(c32)N5c2ccccc2)cc1",
+      "N#Cc1c(-n2c3ccccc3c3ccccc32)c(-n2c3ccccc3c3ccccc32)cc(-n2c3ccccc3c3ccccc32)c1-n1c2ccccc2c2ccccc21",
+      "CC(C)(C)c1ccc2c(c1)c1cc(C(C)(C)C)ccc1n2-c1cc(-n2c3ccc(C(C)(C)C)cc3c3cc(C(C)(C)C)ccc32)c(-n2c3ccc(C(C)(C)C)cc3c3cc(C(C)(C)C)ccc32)c(C#N)c1-n1c2ccc(C(C)(C)C)cc2c2cc(C(C)(C)C)ccc21",
+      "N#Cc1c(-n2c3ccccc3c3ccccc32)c(-n2c3ccccc3c3ccccc32)c(-n2c3ccccc3c3ccccc32)c(-n2c3ccccc3c3ccccc32)c1-n1c2ccccc2c2ccccc21",
+      "CC(C)(C)c1ccc2c(c1)c1cc(C(C)(C)C)ccc1n2-c1c(C#N)c(-n2c3ccc(C(C)(C)C)cc3c3cc(C(C)(C)C)ccc32)c(-n2c3ccc(C(C)(C)C)cc3c3cc(C(C)(C)C)ccc32)c(-n2c3ccc(C(C)(C)C)cc3c3cc(C(C)(C)C)ccc32)c1-n1c2ccc(C(C)(C)C)cc2c2cc(C(C)(C)C)ccc21",
+      "N#Cc1c(-n2c3ccccc3c3ccccc32)nc(-n2c3ccccc3c3ccccc32)c(C#N)c1-c1ccccc1",
+      "N#Cc1ccc2c(c1)C1(c3cc(C#N)ccc3-2)c2ccccc2N(c2ccccc2)c2ccccc21"
+    ],
+    "new_molecules_relative_to_old_union": 2,
+    "reused_unaffected_molecules": 188,
+    "protocol_counts": {
+      "ETKDGv3-10conf-MMFF94s-UFF-fallback-v1": 186,
+      "ETKDGv3-single-conf-MMFF94s-UFF-max500-runtime-fallback-v1": 14,
+      "ETKDGv3-single-conf-MMFF94s-UFF-max500-curated-fallback-v1": 3
+    },
+    "runtime_fallback_molecules": 3,
+    "nonconverged_selected_conformers": 6,
+    "descriptor_shape": [
+      203,
+      12,
+      4000
+    ],
+    "descriptor_dtype": "float64",
+    "descriptor_sha256": "22c9e9dd49aa660ed6e21b8e7f6ddd244b4069241cc10e80fb987c6a39ff6208",
+    "structures_sha256": "103903620c031ed164e59b6f3c68f3033e3fa036e42f45269cd7d52411e7f992",
+    "record_map_sha256": "cc90aae4e5eb027f9abfb7d5adaf9898aaba2301304301b752f6915ef481b7bd",
+    "source_hashes": {
+      "newdataandcode/em.csv": "1509119d3c8a4f94b3c2d1cab5028f20b318139f36170df5da602026e308be9c",
+      "newdataandcode/Est.csv": "f222bccc923d05110dc103f4f1383535bd06476388ca02baea8acc18beed743f",
+      "optedcode/curated/Est_repaired.csv": "cddc4a8025c099adf5182ca99a39a89e34e0d817d1ae0945594218871f77445e",
+      "data/wlem_clean.csv": "99f29a765ca3f25343216860d4513ce3959bd7811f4a11fd32899185b9af3271",
+      "data/EST_clean.csv": "fa288c13ae5742887230099218899a76186874b1275383156e287adbaa349847",
+      "newdataandcode/lib_no_c.py": "4d854776d2ffa6d50d9ac9a3e39ce20ad7f2973b20c89cf0ddf904a0e9fb2d2e"
+    },
+    "old_generation_descriptor_sha256": "3da8a8e88a455352fea921d6dac93b9f30cccdc14f6395023ce42c2b03df99dd",
+    "selection_rule": "All 15 repaired molecules freshly regenerated with ETKDGv3 and MMFF94s/UFF; unaffected molecules reuse old cache. Full protocol selects the lowest force-field energy among 10 conformers; explicit single-conformer fallback is recorded.",
+    "elapsed_seconds": 96.35882997512817,
+    "boundary": "Force-field coordinates are computational representations, not experimental geometries."
+  },
+  "code_hashes": {
+    "optimize.py": "b9f2137b67077c1ae88340cd41d4f5b27fed7531669ca913a84b52d0f428668c",
+    "optimize_random10.py": "a557bc04cdf7352a73402955fe5b7337af456c0ad4b17743e1ea4e3da7071d06",
+    "optimize_wlem_representation_xgboost_mse.py": "4ff3c42f2d2151c7cce380ba5f7b2fcbe1f0d4ee9c8af1f7f18e470ac26be414",
+    "raw_model_data.py": "675fdcbc730f751f0ca90f0fab6c83261a8e1d6c2fee96462a8483ca8dc1f4ec",
+    "model_zoo.py": "f8e30c4a02f57bf16d221e0ff7c74088c9d90eafbde4ae9dd324370f30423ff6",
+    "generate_opt3d.py": "3250baa27e8a474ab7bf45d659e2f97556b899a8f0ecd61ad1a8de7ea5a8b4af",
+    "opt3d_core.py": "bcd0d526e35332d9ff2231e968cc68bc8af4ced6f1fc1aa7428bff5abb1eba89"
+  },
+  "oracle_selection": false,
+  "boundary": "Outer-test labels are used only for one final evaluation; candidate ranking uses inner-CV MSE inside each outer training partition."
+}

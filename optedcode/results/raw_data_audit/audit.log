@@ -1,0 +1,47 @@
+emission {
+  "source": "newdataandcode\\em.csv",
+  "source_sha256": "1509119d3c8a4f94b3c2d1cab5028f20b318139f36170df5da602026e308be9c",
+  "rows": 212,
+  "columns": [
+    "Chromophore",
+    "em"
+  ],
+  "valid_smiles": 212,
+  "invalid_smiles": 0,
+  "outer_whitespace_removed": 14,
+  "finite_targets": 212,
+  "valid_smiles_and_finite_targets": 212,
+  "unique_canonical_smiles": 192,
+  "canonical_duplicate_rows": 20,
+  "canonical_duplicate_groups": 20,
+  "canonical_groups_with_conflicting_targets": 7,
+  "existing_cleaned_rows": 177,
+  "existing_target_is_ordered_subsequence_of_raw_valid": true,
+  "target_min": 371.0,
+  "target_max": 693.0,
+  "boundary": "Canonical SMILES identifies molecular graphs, not conformers, literature provenance or measurement equivalence."
+}
+gap {
+  "source": "newdataandcode\\Est.csv",
+  "source_sha256": "f222bccc923d05110dc103f4f1383535bd06476388ca02baea8acc18beed743f",
+  "rows": 205,
+  "columns": [
+    "SMILES",
+    "Est"
+  ],
+  "valid_smiles": 190,
+  "invalid_smiles": 15,
+  "outer_whitespace_removed": 0,
+  "finite_targets": 205,
+  "valid_smiles_and_finite_targets": 190,
+  "unique_canonical_smiles": 171,
+  "canonical_duplicate_rows": 19,
+  "canonical_duplicate_groups": 19,
+  "canonical_groups_with_conflicting_targets": 7,
+  "existing_cleaned_rows": 163,
+  "existing_target_is_ordered_subsequence_of_raw_valid": true,
+  "target_min": -0.39,
+  "target_max": 0.82,
+  "boundary": "Canonical SMILES identifies molecular graphs, not conformers, literature provenance or measurement equivalence."
+}
+Audit: D:\owncloud\group\TADF\revise\TADF2\optedcode\results\raw_data_audit\raw_data_audit.json

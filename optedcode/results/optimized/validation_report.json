@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "partial_evaluation": false,
+  "targets": {
+    "emission": {
+      "outer_folds": 15,
+      "predictions": 531,
+      "candidate_rows": 600,
+      "component_prediction_rows": 1593,
+      "source_hashes_match": true,
+      "metrics_recalculated": true,
+      "partitions_recalculated": true,
+      "ensemble_predictions_recalculated": true,
+      "selected_features_belong_to_selected_blocks": true
+    },
+    "gap": {
+      "outer_folds": 15,
+      "predictions": 489,
+      "candidate_rows": 600,
+      "component_prediction_rows": 1467,
+      "source_hashes_match": true,
+      "metrics_recalculated": true,
+      "partitions_recalculated": true,
+      "ensemble_predictions_recalculated": true,
+      "selected_features_belong_to_selected_blocks": true
+    }
+  },
+  "boundary": "This validates numerical integrity, not upstream curation, molecular grouping or external generalization."
+}

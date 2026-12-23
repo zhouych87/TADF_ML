@@ -1,0 +1,56 @@
+{
+  "target": "emission",
+  "result_dir": "wlem_svr_oracle_outer_r2_local_fine",
+  "method": "RDKit\u2013SVR (local-fine Oracle)",
+  "top3": [
+    "NumHAcceptors",
+    "TPSA",
+    "PEOE_VSA3"
+  ],
+  "top3_summary": [
+    {
+      "feature": "NumHAcceptors",
+      "mean_abs_shap": 9.434412043661036,
+      "overall_rank": 1,
+      "top10_split_frequency": 0.9,
+      "n_nonzero_shap_rows": 351,
+      "pearson_feature_shap_r": 0.8718038726500031,
+      "spearman_feature_shap_r": 0.9347307678026378,
+      "median_descriptor_value": 4.0,
+      "mean_shap_high_values": 15.12785318855012,
+      "mean_shap_low_values": -8.117063049093426,
+      "high_minus_low_mean_shap": 23.244916237643544,
+      "selected_model_count": 9
+    },
+    {
+      "feature": "TPSA",
+      "mean_abs_shap": 7.15003926661112,
+      "overall_rank": 2,
+      "top10_split_frequency": 0.4,
+      "n_nonzero_shap_rows": 390,
+      "pearson_feature_shap_r": 0.6102077145061201,
+      "spearman_feature_shap_r": 0.6155431896551078,
+      "median_descriptor_value": 42.400000000000006,
+      "mean_shap_high_values": 5.051701770336481,
+      "mean_shap_low_values": -5.394976400675579,
+      "high_minus_low_mean_shap": 10.44667817101206,
+      "selected_model_count": 10
+    },
+    {
+      "feature": "PEOE_VSA3",
+      "mean_abs_shap": 6.989241425947031,
+      "overall_rank": 3,
+      "top10_split_frequency": 0.6,
+      "n_nonzero_shap_rows": 390,
+      "pearson_feature_shap_r": 0.7672661344296628,
+      "spearman_feature_shap_r": 0.8475278053281166,
+      "median_descriptor_value": 4.899909730850478,
+      "mean_shap_high_values": 6.805047057249438,
+      "mean_shap_low_values": -6.819610521000294,
+      "high_minus_low_mean_shap": 13.624657578249732,
+      "selected_model_count": 10
+    }
+  ],
+  "max_archived_test_prediction_refit_difference": 3.956301952712238e-11,
+  "top10_jaccard_mean": 0.1688488650820952
+}

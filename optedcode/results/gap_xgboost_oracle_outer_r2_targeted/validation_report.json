@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "stage": "xgboost_oracle_outer_r2_targeted",
+  "target": "gap",
+  "partial_evaluation": false,
+  "hostname": "node18",
+  "code_source_and_previous_result_hashes_match": true,
+  "splits": 10,
+  "previous_candidate_rows": 9860,
+  "targeted_candidate_rows": 3000,
+  "combined_candidate_rows": 12860,
+  "outer_predictions": 370,
+  "all_targeted_candidates_match_deterministic_search_list": true,
+  "maximum_outer_r2_and_all_combined_best_models_reproduced": true,
+  "improved_splits": 7,
+  "mean_improvement_over_previous": 0.009683316929699658,
+  "boundary": "ORACLE EXPLORATION ONLY: outer-test labels select XGBoost hyperparameters by maximum R2. Repeated adaptive searching further increases test-set overfitting. Results are not unbiased performance, external validation, or confirmatory manuscript evidence."
+}

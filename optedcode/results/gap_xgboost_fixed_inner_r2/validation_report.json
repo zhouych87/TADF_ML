@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "stage": "xgboost_fixed_inner_r2",
+  "target": "gap",
+  "partial_evaluation": false,
+  "hostname": "node18",
+  "code_source_and_input_hashes_match": true,
+  "fixed_config_is_argmax_of_pooled_inner_R2": true,
+  "outer_predictions_and_metrics_reproduced": true,
+  "sampled_candidate_count": 150,
+  "oracle_champion_count": 12,
+  "mean_test_R2": 0.4394865084220346,
+  "std_test_R2": 0.2620900238803917,
+  "mean_test_MAE": 0.07423390636288733,
+  "mean_test_RMSE": 0.10121100811664556
+}

@@ -1,0 +1,228 @@
+{
+  "status": "passed",
+  "targets": {
+    "emission": {
+      "n_samples": 177,
+      "target_min": 371.0,
+      "target_max": 693.0,
+      "candidates": [
+        {
+          "name": "RDKit_rf_order",
+          "family": "RDKit",
+          "source": "data/datafigs/fig2e/em_rdkit_cleaned_processed_sorted.pkl",
+          "sha256": "d184dfed17051a563d274ee60bec7024788a48a94bf292ebd010fa358986f97e",
+          "n_samples": 177,
+          "n_features": 219,
+          "metadata": {},
+          "duplicate_feature_name_count": 0,
+          "duplicate_feature_names": {},
+          "finite_inputs": true,
+          "target_order_matches_reference": true
+        },
+        {
+          "name": "RDKit_xgb_order",
+          "family": "RDKit",
+          "source": "data/datafigs/fig2f/em_rdkit_cleaned_processed_sorted.pkl",
+          "sha256": "6874da5be75f91eb0c850f1fca1cbb7c924789a659018554b2e9147862cac847",
+          "n_samples": 177,
+          "n_features": 219,
+          "metadata": {},
+          "duplicate_feature_name_count": 0,
+          "duplicate_feature_names": {},
+          "finite_inputs": true,
+          "target_order_matches_reference": true
+        },
+        {
+          "name": "Morgan_r2",
+          "family": "Morgan",
+          "source": "data/datafigs/fig2c/em_512m2_cleaned_sorted.csv",
+          "sha256": "5206435c2d49fcd1fc05ceee108d4761d48877508774c7a36b9740e5992fa8bd",
+          "n_samples": 177,
+          "n_features": 514,
+          "metadata": {
+            "radius": 2
+          },
+          "duplicate_feature_name_count": 0,
+          "duplicate_feature_names": {},
+          "finite_inputs": true,
+          "target_order_matches_reference": true
+        },
+        {
+          "name": "Morgan_r3",
+          "family": "Morgan",
+          "source": "data/datafigs/fig2d/em_512m3_cleaned_sorted.pkl",
+          "sha256": "d21af5040c539c92f3654ec2ff4a599924a7ea6d85c19237969c4024646e2e08",
+          "n_samples": 177,
+          "n_features": 514,
+          "metadata": {
+            "radius": 3
+          },
+          "duplicate_feature_name_count": 0,
+          "duplicate_feature_names": {},
+          "finite_inputs": true,
+          "target_order_matches_reference": true
+        },
+        {
+          "name": "OPT3D_sl0.1_nsc300",
+          "family": "OPT3D",
+          "source": "data/datafigs/fig2a/opt3d_sl0.1_nsc300_sorted.pkl",
+          "sha256": "b84d5d7e05ab6945321f0fe4853c56253e5ca13cd165abd4df7d56dd50d08829",
+          "n_samples": 177,
+          "n_features": 2400,
+          "metadata": {
+            "sl": 0.1,
+            "nsc": 300
+          },
+          "duplicate_feature_name_count": 0,
+          "duplicate_feature_names": {},
+          "finite_inputs": true,
+          "target_order_matches_reference": true
+        },
+        {
+          "name": "OPT3D_sl1.0_nsc40",
+          "family": "OPT3D",
+          "source": "data/datafigs/fig2b/opt3d_sl1.0_nsc40_xgb_sorted.pkl",
+          "sha256": "a7cbac2aea0420fdb92f6bb28e48bf9bd4687a0da6ebd7404c840814281916c0",
+          "n_samples": 177,
+          "n_features": 320,
+          "metadata": {
+            "sl": 1.0,
+            "nsc": 40
+          },
+          "duplicate_feature_name_count": 0,
+          "duplicate_feature_names": {},
+          "finite_inputs": true,
+          "target_order_matches_reference": true
+        }
+      ],
+      "distinct_candidates_after_deduplication": [
+        "RDKit_rf_order",
+        "Morgan_r2",
+        "Morgan_r3",
+        "OPT3D_sl0.1_nsc300",
+        "OPT3D_sl1.0_nsc40"
+      ],
+      "exact_duplicates_excluded": [
+        {
+          "kept": "RDKit_rf_order",
+          "duplicate": "RDKit_xgb_order",
+          "source": "data/datafigs/fig2f/em_rdkit_cleaned_processed_sorted.pkl"
+        }
+      ]
+    },
+    "gap": {
+      "n_samples": 163,
+      "target_min": -0.39,
+      "target_max": 0.82,
+      "candidates": [
+        {
+          "name": "RDKit_rf_order",
+          "family": "RDKit",
+          "source": "data/fig3e/Est_rdkit_cleaned_sorted.pkl",
+          "sha256": "c7f0f01562482ace98defa8cb8cb0168a4f20fb42f1751647deb6215516a8955",
+          "n_samples": 163,
+          "n_features": 226,
+          "metadata": {},
+          "duplicate_feature_name_count": 0,
+          "duplicate_feature_names": {},
+          "finite_inputs": true,
+          "target_order_matches_reference": true
+        },
+        {
+          "name": "RDKit_xgb_order",
+          "family": "RDKit",
+          "source": "data/fig3f/Est_rdkit_cleaned_sorted.pkl",
+          "sha256": "ac9105a75b46d85ddfa46675628b7478d9bb524f3ae89faaf06b7b1a3c14eeed",
+          "n_samples": 163,
+          "n_features": 226,
+          "metadata": {},
+          "duplicate_feature_name_count": 0,
+          "duplicate_feature_names": {},
+          "finite_inputs": true,
+          "target_order_matches_reference": true
+        },
+        {
+          "name": "Morgan_r1_rf_order",
+          "family": "Morgan",
+          "source": "data/fig3c/Est_1024m1_cleaned_sorted.pkl",
+          "sha256": "e2530e2919d4a3453e452809dc266d96556b72ffac557f2adc8e4fbaece31faf",
+          "n_samples": 163,
+          "n_features": 1026,
+          "metadata": {
+            "radius": 1
+          },
+          "duplicate_feature_name_count": 0,
+          "duplicate_feature_names": {},
+          "finite_inputs": true,
+          "target_order_matches_reference": true
+        },
+        {
+          "name": "Morgan_r1_xgb_order",
+          "family": "Morgan",
+          "source": "data/fig3d/Est_1024m1_cleaned_sorted.pkl",
+          "sha256": "e4ae6ee234008c36d98f024cf9a95e7c5d827f11c7c77d8f7dcc26e7e0321d42",
+          "n_samples": 163,
+          "n_features": 1026,
+          "metadata": {
+            "radius": 1
+          },
+          "duplicate_feature_name_count": 0,
+          "duplicate_feature_names": {},
+          "finite_inputs": true,
+          "target_order_matches_reference": true
+        },
+        {
+          "name": "OPT3D_sl0.02_nsc380",
+          "family": "OPT3D",
+          "source": "data/fig3a/opt3d_sl0.02_nsc380_rf_sorted.pkl",
+          "sha256": "9053fa4755c49e67dbcebea944c53dedb63f9dc8afbe3ba3b5deec3882f15c59",
+          "n_samples": 163,
+          "n_features": 3040,
+          "metadata": {
+            "sl": 0.02,
+            "nsc": 380
+          },
+          "duplicate_feature_name_count": 0,
+          "duplicate_feature_names": {},
+          "finite_inputs": true,
+          "target_order_matches_reference": true
+        },
+        {
+          "name": "OPT3D_sl0.1_nsc60",
+          "family": "OPT3D",
+          "source": "data/fig3b/opt3d_sl0.1_nsc60_xgb_sorted.pkl",
+          "sha256": "d1f2bc5652e886fd18fa8723f0b2720c4e71d8ae94bdd26aacbb3610ed2b8bba",
+          "n_samples": 163,
+          "n_features": 480,
+          "metadata": {
+            "sl": 0.1,
+            "nsc": 60
+          },
+          "duplicate_feature_name_count": 0,
+          "duplicate_feature_names": {},
+          "finite_inputs": true,
+          "target_order_matches_reference": true
+        }
+      ],
+      "distinct_candidates_after_deduplication": [
+        "RDKit_rf_order",
+        "Morgan_r1_rf_order",
+        "OPT3D_sl0.02_nsc380",
+        "OPT3D_sl0.1_nsc60"
+      ],
+      "exact_duplicates_excluded": [
+        {
+          "kept": "RDKit_rf_order",
+          "duplicate": "RDKit_xgb_order",
+          "source": "data/fig3f/Est_rdkit_cleaned_sorted.pkl"
+        },
+        {
+          "kept": "Morgan_r1_rf_order",
+          "duplicate": "Morgan_r1_xgb_order",
+          "source": "data/fig3d/Est_1024m1_cleaned_sorted.pkl"
+        }
+      ]
+    }
+  },
+  "boundary": "Only existing matrices are audited. New OPT3D sL/nsc values require source coordinates and the original generator."
+}

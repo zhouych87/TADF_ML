@@ -1,0 +1,53 @@
+{
+  "top3": [
+    "BCUT2D_CHGLO",
+    "BCUT2D_MWLOW",
+    "TPSA"
+  ],
+  "top3_summary": [
+    {
+      "feature": "BCUT2D_CHGLO",
+      "mean_abs_shap": 0.011757929624995136,
+      "overall_rank": 1,
+      "top10_split_frequency": 1.0,
+      "n_nonzero_shap_rows": 370,
+      "pearson_feature_shap_r": 0.6214577460118502,
+      "spearman_feature_shap_r": 0.593440207134807,
+      "median_descriptor_value": -2.3828868995067953,
+      "mean_shap_high_values": 0.01430108614094442,
+      "mean_shap_low_values": -0.001803399135423132,
+      "high_minus_low_mean_shap": 0.016104485276367552,
+      "selected_model_count": 10
+    },
+    {
+      "feature": "BCUT2D_MWLOW",
+      "mean_abs_shap": 0.01119769432700343,
+      "overall_rank": 2,
+      "top10_split_frequency": 0.5,
+      "n_nonzero_shap_rows": 222,
+      "pearson_feature_shap_r": 0.3592718369383624,
+      "spearman_feature_shap_r": 0.602097081156707,
+      "median_descriptor_value": 9.733701013473846,
+      "mean_shap_high_values": 0.019414782308409817,
+      "mean_shap_low_values": -0.008690775202662085,
+      "high_minus_low_mean_shap": 0.028105557511071903,
+      "selected_model_count": 6
+    },
+    {
+      "feature": "TPSA",
+      "mean_abs_shap": 0.00929090606219393,
+      "overall_rank": 3,
+      "top10_split_frequency": 0.7,
+      "n_nonzero_shap_rows": 333,
+      "pearson_feature_shap_r": -0.5632082083999799,
+      "spearman_feature_shap_r": -0.6107765325863173,
+      "median_descriptor_value": 43.51,
+      "mean_shap_high_values": -0.006976469324581558,
+      "mean_shap_low_values": 0.008135023137646717,
+      "high_minus_low_mean_shap": -0.015111492462228274,
+      "selected_model_count": 9
+    }
+  ],
+  "top10_jaccard_mean": 0.29239440565549957,
+  "pairing_note": "top3_summary correlations/directional fields computed from verified TreeSHAP values paired with true held-out RDKit descriptor values (see manuscript Section 3.3 and reproducibility README). mean_abs_shap, ranks and selection counts unchanged."
+}

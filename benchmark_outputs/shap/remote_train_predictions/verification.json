@@ -1,0 +1,50 @@
+{
+  "xgboost": "2.1.2",
+  "targets": {
+    "emission": {
+      "runs": {
+        "wlem_opt3d_xgboost_inner_mse": {
+          "max_abs_test_prediction_diff": 5.684341886080802e-14
+        },
+        "wlem_mgfp_xgboost_inner_mse": {
+          "max_abs_test_prediction_diff": 5.684341886080802e-14
+        },
+        "wlem_rdkit_xgboost_inner_mse": {
+          "max_abs_test_prediction_diff": 5.684341886080802e-14
+        },
+        "wlem_opt3d_xgboost_outer_mse": {
+          "max_abs_test_prediction_diff": 5.684341886080802e-14
+        },
+        "wlem_mgfp_xgboost_outer_mse": {
+          "max_abs_test_prediction_diff": 5.684341886080802e-14
+        },
+        "wlem_rdkit_xgboost_outer_mse": {
+          "max_abs_test_prediction_diff": 5.684341886080802e-14
+        }
+      }
+    },
+    "gap": {
+      "runs": {
+        "gap_opt3d_xgboost_inner_mse": {
+          "max_abs_test_prediction_diff": 9.71445146547012e-17
+        },
+        "gap_mgfp_xgboost_inner_mse": {
+          "max_abs_test_prediction_diff": 9.80118763926896e-17
+        },
+        "gap_rdkit_xgboost_inner_mse": {
+          "max_abs_test_prediction_diff": 9.71445146547012e-17
+        },
+        "gap_opt3d_xgboost_outer_mse": {
+          "max_abs_test_prediction_diff": 9.71445146547012e-17
+        },
+        "gap_mgfp_xgboost_outer_mse": {
+          "max_abs_test_prediction_diff": 9.71445146547012e-17
+        },
+        "gap_rdkit_xgboost_outer_mse": {
+          "max_abs_test_prediction_diff": 9.71445146547012e-17
+        }
+      }
+    }
+  },
+  "best_gap_shap_max_test_prediction_diff": 9.71445146547012e-17
+}

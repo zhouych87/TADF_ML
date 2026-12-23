@@ -1,0 +1,22 @@
+canonical_smiles,n_records,csv_lines,values,min,max,spread,consolidated_value
+c1ccc(-c2nc(-c3ccccc3)nc(-c3ccc(N4c5ccccc5C(c5ccccc5)(c5ccccc5)c5ccccc54)cc3)n2)cc1,2,14; 177,0.28; 0.133,0.133,0.28,0.14700000000000002,0.28
+CC1(C)c2ccccc2N(c2ccc(-c3nc(-c4ccccc4)nc(-c4ccccc4)n3)cc2)c2ccccc21,2,56; 178,0.046; 0.062,0.046,0.062,0.016,0.062
+CC1(C)c2ccccc2N(c2ccc(S(=O)(=O)c3ccc(N4c5ccccc5C(C)(C)c5ccccc54)cc3)cc2)c2ccccc21,2,20; 55,0.09; 0.08,0.08,0.09,0.009999999999999995,0.09
+O=S(=O)(c1ccc(N2c3ccccc3N(c3ccccc3)c3ccccc32)cc1)c1ccc(N2c3ccccc3N(c3ccccc3)c3ccccc32)cc1,2,17; 28,0.09; 0.0939,0.09,0.0939,0.0039000000000000007,0.0939
+COc1ccc(N(c2ccc(OC)cc2)c2ccc3c(ccc4nc5ccc6cc(N(c7ccc(OC)cc7)c7ccc(OC)cc7)ccc6c5nc43)c2)cc1,2,48; 88,0.1935; 0.19,0.19,0.1935,0.003500000000000003,0.1935
+c1ccc2c(c1)Oc1ccccc1N2c1ccc2c(ccc3nc4ccc5cc(N6c7ccccc7Oc7ccccc76)ccc5c4nc32)c1,2,47; 87,0.0235; 0.02,0.02,0.0235,0.0034999999999999996,0.0235
+N#Cc1cc(N2c3ccccc3Sc3ccccc32)c(N2c3ccccc3Sc3ccccc32)cc1C#N,2,45; 91,0.0633; 0.06,0.06,0.0633,0.0032999999999999974,0.0633
+N#Cc1cc(N2c3ccccc3Oc3ccccc32)c(N2c3ccccc3Oc3ccccc32)cc1C#N,2,44; 90,0.1633; 0.16,0.16,0.1633,0.0032999999999999974,0.1633
+CC1(C)c2ccccc2N(c2cc(C#N)c(C#N)cc2N2c3ccccc3C(C)(C)c3ccccc32)c2ccccc21,2,46; 89,0.2733; 0.27,0.27,0.2733,0.0032999999999999696,0.2733
+CC1(C)c2ccccc2N(c2ccc(-c3ccc4c(c3)c3ccccc3c3nc5cc(C#N)c(C#N)cc5nc43)cc2)c2ccccc21,2,108; 120,0.0351; 0.0351,0.0351,0.0351,0.0,0.0351
+CC1(C)c2ccccc2N(c2ccc(-c3ccc4c(c3)c3ccccc3c3nc(C#N)c(C#N)nc43)cc2)c2ccccc21,2,110; 122,0.151; 0.151,0.151,0.151,0.0,0.151
+CC(C)(C)c1ccc(N2C(=O)c3cccc4c(N5c6ccccc6C(c6ccccc6)(c6ccccc6)c6ccccc65)ccc(c34)C2=O)cc1,2,104; 116,0.1749; 0.1749,0.1749,0.1749,0.0,0.1749
+CC(C)(C)c1ccc(N2C(=O)c3cccc4c(N5c6ccccc6C(C)(C)c6ccccc65)ccc(c34)C2=O)cc1,2,105; 117,0.0949; 0.0949,0.0949,0.0949,0.0,0.0949
+Cc1nc(C)c(C#N)c(-c2ccc(N3c4ccccc4C(c4ccccc4)(c4ccccc4)c4ccccc43)cc2)c1C#N,2,113; 125,0.1; 0.1,0.1,0.1,0.0,0.1
+Cc1nc(C)c(C#N)c(-c2ccc(N3c4ccccc4C(c4ccc5c(c4)c4ccccc4n5-c4ccccc4)(c4ccc5c(c4)c4ccccc4n5-c4ccccc4)c4ccccc43)cc2)c1C#N,2,114; 126,0.11; 0.11,0.11,0.11,0.0,0.11
+Cc1nc(C)c(C#N)c(-c2ccc(N3c4ccccc4C(c4ccc(-n5c6ccccc6c6ccccc65)cc4)(c4ccc(-n5c6ccccc6c6ccccc65)cc4)c4ccccc43)cc2)c1C#N,2,115; 127,0.13; 0.13,0.13,0.13,0.0,0.13
+Cc1ccc(N(c2ccc(C)cc2)c2ccc(-c3ccc4c(c3)c3ccccc3c3nc5cc(C#N)c(C#N)cc5nc43)cc2)cc1,2,107; 119,0.1151; 0.1151,0.1151,0.1151,0.0,0.1151
+Cc1ccc(N(c2ccc(C)cc2)c2ccc(-c3ccc4c(c3)c3ccccc3c3nc(C#N)c(C#N)nc43)cc2)cc1,2,109; 121,0.1851; 0.1851,0.1851,0.1851,0.0,0.1851
+c1ccc(-c2nc3ccc(N4c5ccccc5Oc5ccccc54)cc3nc2-c2ccccc2)cc1,2,111; 123,0.0754; 0.0754,0.0754,0.0754,0.0,0.0754
+c1ccc2c(c1)Oc1ccccc1N2c1ccc(-c2nc3ccc(N4c5ccccc5Oc5ccccc54)cc3nc2-c2ccc(N3c4ccccc4Oc4ccccc43)cc2)cc1,2,112; 124,0.0354; 0.0354,0.0354,0.0354,0.0,0.0354
+c1ccc2c(c1)Sc1ccccc1N2c1ccc2c(ccc3nc4ccc5cc(N6c7ccccc7Sc7ccccc76)ccc5c4nc32)c1,2,106; 118,0.1447; 0.1447,0.1447,0.1447,0.0,0.1447

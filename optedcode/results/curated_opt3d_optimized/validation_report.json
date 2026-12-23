@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "partial_evaluation": false,
+  "code_hashes_match": true,
+  "descriptor_hash_match": true,
+  "record_map_hash_match": true,
+  "source_hashes_match": true,
+  "all_15_repaired_molecules_regenerated": true,
+  "targets": {
+    "emission": {
+      "records": 192,
+      "unique_molecules": 192,
+      "outer_folds": 15,
+      "predictions": 576,
+      "candidate_rows": 900,
+      "curated_target_and_canonical_order_recalculated": true,
+      "grouped_partitions_recalculated": true,
+      "metrics_recalculated": true,
+      "ensemble_predictions_recalculated": true,
+      "training_fold_feature_selection_recalculated": true
+    },
+    "gap": {
+      "records": 184,
+      "unique_molecules": 184,
+      "outer_folds": 15,
+      "predictions": 552,
+      "candidate_rows": 900,
+      "curated_target_and_canonical_order_recalculated": true,
+      "grouped_partitions_recalculated": true,
+      "metrics_recalculated": true,
+      "ensemble_predictions_recalculated": true,
+      "training_fold_feature_selection_recalculated": true
+    }
+  },
+  "boundary": "Numerical, provenance and grouping integrity only; no scaffold-separated or external validation claim."
+}

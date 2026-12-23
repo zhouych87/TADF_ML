@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+reproduced_outputs/
+optedcode/generated/opt3d_curated/descriptors.npy.part
+optedcode/generated/opt3d_curated/descriptors_local_regeneration_info.json
+.DS_Store

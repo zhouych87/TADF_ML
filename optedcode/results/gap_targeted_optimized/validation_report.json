@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "partial_evaluation": false,
+  "code_hashes_match": true,
+  "source_hashes_match": true,
+  "descriptor_hash_match": true,
+  "record_map_hash_match": true,
+  "records": 184,
+  "unique_molecules": 184,
+  "outer_folds": 15,
+  "outer_predictions": 552,
+  "candidate_rows": 1200,
+  "curated_target_and_canonical_order_recalculated": true,
+  "fresh_grouped_partitions_recalculated": true,
+  "metrics_recalculated": true,
+  "outer_ensemble_predictions_recalculated": true,
+  "inner_oof_baseline_and_simplex_weights_recalculated": true,
+  "training_fold_feature_selection_recalculated": true,
+  "boundary": "Integrity and fresh-split confirmation only; model development used diagnostics from the same 184 molecules and no external validation is claimed."
+}

@@ -1,0 +1,2 @@
+r2,mae,rmse,target,model_family,n_samples,n_outer_LOO_folds,inner_CV,selection_metric,candidate_count_per_outer_fold,total_candidate_fits_including_refit,mean_selected_inner_MSE,elapsed_seconds,leakage_control
+0.7637870794618564,21.30899821207288,29.722263500206857,emission,ExtraTrees,192,192,3-fold GroupKFold by canonical molecule,minimum mean inner MSE,8,4800,1097.2526636799876,99.5425283908844,"For each outer LOO fold, feature selection, scaling and HPO use only the remaining molecules; the held-out molecule is never used to select or fit."

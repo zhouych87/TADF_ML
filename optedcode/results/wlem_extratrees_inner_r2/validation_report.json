@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "stage": "inner_r2_selection",
+  "splits": 10,
+  "candidate_rows": 6332,
+  "outer_predictions": 390,
+  "maximum_inner_r2_and_all_best_models_reproduced": true,
+  "boundary": "Outer test partitions do not select candidates. Model-family focusing and grid development were post hoc on repeated splits; this is not independent external validation."
+}

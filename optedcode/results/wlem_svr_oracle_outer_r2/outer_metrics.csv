@@ -1,0 +1,2 @@
+split,split_number,n_train,n_test,train_R2,train_MAE,train_RMSE,test_R2,test_MAE,test_RMSE,best_candidate,candidate_count,elapsed_seconds,oracle_selection
+0,1,153,39,0.988868456610149,2.565340871491515,6.564603246783717,0.876265102088658,16.068585070578216,19.829563997686687,5235,6048,9134.90273308754,True
